@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Freitas Maker | Produção audiovisual</title>
 <meta name="description" content="Freitas Maker: produção audiovisual com linguagem cinematográfica para shows, eventos, casamentos, marcas e redes sociais. Fundada por Luan Freitas.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://wzanbbetyuigganlcdgv.supabase.co wss://wzanbbetyuigganlcdgv.supabase.co; frame-src 'none'; worker-src 'none'; manifest-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta name="format-detection" content="telephone=no">
@@ -87,13 +87,14 @@ nav.dk{display:none;gap:2px}nav.dk a{font:600 .62rem Archivo,sans-serif;font-str
   <nav class="dk" aria-label="Navegação principal" id="navd"></nav>
   <div style="display:flex;align-items:center;gap:8px">
     
+    <a href="#conta" class="ib" id="ibc" aria-label="Área do cliente"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
     <a href="#reservas" class="btn b1 hbtn">Reserve sua data</a>
     <button class="hb" id="hb" aria-label="Abrir menu"><i></i><i></i></button>
   </div>
 </div></header>
 <div id="mm"><nav id="mmn" aria-label="Menu"></nav>
   <div style="margin-top:auto;display:grid;gap:10px;padding-top:20px">
-    <a href="#reservas" class="btn b3">Reserve sua data</a>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><a href="#reservas" class="btn b3">Reserve sua data</a><a href="#conta" class="btn b2">Área do cliente</a></div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><a class="btn b2" href="https://wa.me/553598917980" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn b2" href="https://www.instagram.com/freiitasmaker/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
   </div>
 </div>
@@ -284,6 +285,35 @@ nav.dk{display:none;gap:2px}nav.dk a{font:600 .62rem Archivo,sans-serif;font-str
 
 <!-- ═════════ PAINEL ═════════ -->
 
+<section class="pg" id="p-conta">
+<style>.ct{max-width:1100px;margin:0 auto;padding:110px 20px 120px}@media(min-width:640px){.ct{padding:150px 32px 100px}}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:560px;margin-top:28px}.kp button{border:1px solid rgba(255,255,255,.1);background:var(--i9);padding:12px;text-align:left}.kp b{display:block;font:800 1.9rem/1 Archivo;color:var(--azul)}.kp span{display:block;font-size:.7rem;color:rgba(255,255,255,.55);margin-top:6px;line-height:1.2}
+.li{display:flex;align-items:center;gap:14px;border:1px solid rgba(255,255,255,.1);background:var(--i9);padding:14px;margin-bottom:8px}
+.tl{list-style:none;padding:0;margin:0}.tl li{position:relative;display:flex;gap:14px;padding-bottom:18px}.tl li:not(:last-child):before{content:"";position:absolute;left:11px;top:24px;bottom:2px;width:2px;background:rgba(255,255,255,.1)}.tl li.f:not(:last-child):before{background:var(--azul)}
+.tl i{position:relative;z-index:1;width:24px;height:24px;flex:none;border-radius:50%;border:2px solid rgba(255,255,255,.15);background:var(--ink);display:flex;align-items:center;justify-content:center;font:700 .6rem Manrope;font-style:normal;color:rgba(255,255,255,.35)}
+.tl li.f i{border-color:var(--azul);background:var(--azul);color:#fff}.tl li.a i{border-color:var(--azul);color:var(--azul2);box-shadow:0 0 0 4px rgba(3,132,198,.2);background:var(--ink)}
+.tl b{display:block;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.35)}.tl li.f b,.tl li.a b{color:#fff}.tl small{display:block;font-size:.72rem;color:rgba(255,255,255,.4)}
+.ped{border:1px solid rgba(255,255,255,.1);background:var(--i9);margin-bottom:14px}.ped .tp{display:flex;gap:14px;align-items:center;padding:14px;width:100%;text-align:left}.ped .tp .im{width:76px;height:76px;flex:none;background:var(--i8) center/cover}
+.ped .bd{display:grid;gap:22px;border-top:1px solid rgba(255,255,255,.1);padding:16px}@media(min-width:640px){.ped .bd{grid-template-columns:1fr 1.1fr}}
+dl.dd{display:grid;gap:10px;margin:0;font-size:.9rem}dl.dd dt{font-size:.72rem;color:rgba(255,255,255,.4)}dl.dd dd{margin:2px 0 0}</style>
+<div class="ct" id="ct"></div>
+</section>
+<section class="pg" id="p-painel">
+<style>.pn{max-width:1000px;margin:0 auto;padding:30px 16px 150px}@media(min-width:640px){.pn{padding:50px 32px 80px}}.pn h1{font-size:2.2rem}
+.tb{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(5,1fr);background:rgba(5,5,5,.95);border-top:1px solid rgba(255,255,255,.1);padding-bottom:var(--sb)}
+.tb button{padding:12px 2px 10px;font-size:.66rem;color:rgba(255,255,255,.45);position:relative}.tb button.on{color:#fff;box-shadow:inset 0 2px var(--azul)}.tb sup{position:absolute;top:4px;margin-left:2px;background:#fbbf24;color:#000;border-radius:9px;padding:0 5px;font-size:.6rem;font-weight:800}
+.mais{position:fixed;left:0;right:0;bottom:calc(58px + var(--sb));z-index:39;background:var(--i9);border-top:1px solid rgba(255,255,255,.1);padding:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.mais button{border:1px solid rgba(255,255,255,.12);padding:16px 6px;font-size:.8rem;position:relative}.mais button.on{border-color:var(--azul)}
+@media(min-width:1024px){.tb{position:static;display:flex;flex-wrap:wrap;gap:8px;background:none;border:0;margin:18px 0}.tb button{border:1px solid rgba(255,255,255,.15);padding:10px 16px;font-size:.85rem}.tb button.on{background:var(--bone);color:var(--ink);box-shadow:none}.tb .mb{display:none}.mais{display:none!important}}
+@media(max-width:1023px){.tb .dx{display:none}}
+.rl>li{list-style:none;border:1px solid rgba(255,255,255,.1);background:var(--i9);margin-bottom:8px}.rl>li.nv{border-left:2px solid #fbbf24}.rl .top{display:flex;align-items:center;gap:14px;width:100%;padding:14px;text-align:left}
+.rl .dt{width:52px;text-align:center;flex:none}.rl .dt b{display:block;font:800 1.5rem/1 Archivo;font-stretch:120%}.rl .dt small{font-size:.6rem;letter-spacing:.12em;opacity:.5}
+.ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.ex{border-top:1px solid rgba(255,255,255,.1);padding:16px}
+.pf{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:0}@media(min-width:768px){.pf{grid-template-columns:repeat(3,1fr)}}.pf li{border:1px solid rgba(255,255,255,.1);background:var(--i9);list-style:none}.pf .im{aspect-ratio:4/5;background:var(--i8) center/cover}.pf div.tx{padding:10px;font-size:.85rem}
+.etl button{display:block;width:100%;text-align:left;border:1px solid rgba(255,255,255,.1);padding:9px 12px;font-size:.8rem;color:rgba(255,255,255,.7);margin-bottom:6px}.etl button.on{border-color:var(--azul);background:rgba(3,132,198,.2);color:#fff}.etl button:disabled{opacity:.3}
+.etl label{display:flex;gap:6px;align-items:center;font-size:.68rem;color:rgba(255,255,255,.45);margin:-2px 0 8px 4px}</style>
+<style>.st{background:rgba(255,255,255,.08);color:rgba(255,255,255,.7)}.s-cancelada{background:rgba(255,255,255,.08);color:rgba(255,255,255,.5)}.s-orcamento_enviado,.s-pagamento_confirmado,.s-em_producao,.s-finalizado,.s-pronto_retirada,.s-enviado{background:rgba(3,132,198,.2);color:var(--azul2)}.ped .tp{background:none;border:0;color:inherit;cursor:pointer}#ibc.logado{border-color:var(--azul);color:var(--azul2)}.lk{background:none;border:0;cursor:pointer}</style>
+<div class="pn" id="pn"></div>
+</section>
 </main>
 
 <template id="tpl-final"><div class="final"><div class="w rv"><p class="lb">Contato</p>
@@ -301,12 +331,14 @@ body.rsv .wf{bottom:calc(100px + var(--sb))}body.adm .wf{display:none}@media(min
 </style>
 <footer id="ft"><div class="w fg2">
   <div><img src="img/logo.png" alt="Freitas Maker" style="height:48px;width:auto"><p class="muted" style="max-width:340px;font-size:.9rem;margin-top:22px">Produção audiovisual com linguagem cinematográfica para shows, eventos, casamentos, marcas e redes sociais.</p></div>
-  <div><p class="lb">Navegação</p><ul><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#portfolio">Portfólio</a></li><li><a href="#loja">Loja Freitas Maker</a></li><li><a href="#sobre">Sobre mim</a></li><li><a href="#reservas">Reservas</a></li><li><a href="#contato">Contato</a></li></ul></div>
+  <div><p class="lb">Navegação</p><ul><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#portfolio">Portfólio</a></li><li><a href="#loja">Loja Freitas Maker</a></li><li><a href="#sobre">Sobre mim</a></li><li><a href="#reservas">Reservas</a></li><li><a href="#contato">Contato</a></li><li><a href="#conta">Área do cliente</a></li></ul></div>
   <div><p class="lb">Contato</p><ul><li><a href="https://wa.me/553598917980" target="_blank" rel="noopener noreferrer">WhatsApp (35) 9 9891-7980</a></li><li><a href="https://www.instagram.com/freiitasmaker/" target="_blank" rel="noopener noreferrer">@freiitasmaker</a></li></ul></div>
 </div><div class="fb"><div class="w"><span>© 2026 Freitas Maker. Todos os direitos reservados.</span><span>Fundada por Luan Freitas</span></div></div></footer>
 <a class="wf" href="https://wa.me/553598917980?text=Ol%C3%A1%2C%20Freitas%20Maker!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" aria-label="Fale pelo WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.39 9.39 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.44-9.43a9.43 9.43 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43zm8.03-17.46A11.3 11.3 0 0 0 12.05.7C5.79.7.7 5.79.7 12.05c0 2 .52 3.95 1.51 5.67L.6 23.6l6.02-1.58a11.33 11.33 0 0 0 5.42 1.38c6.26 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02z"/></svg></a>
 <div class="lbx2" id="lbx" role="dialog" aria-modal="true"><div class="tp"><b id="lbt" style="font:800 .9rem Archivo;text-transform:uppercase"></b><button id="lbc" aria-label="Fechar">×</button></div><div class="bd" id="lbb"></div></div>
 
+<script src="js/supabase.js"></script>
+<script src="js/conta.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
