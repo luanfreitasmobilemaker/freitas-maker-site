@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Freitas Maker | Produção audiovisual</title>
+<meta name="description" content="Freitas Maker: produção audiovisual com linguagem cinematográfica para shows, eventos, casamentos, marcas e redes sociais. Fundada por Luan Freitas.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="img/perfil.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#050505;--i9:#0a0a0b;--i8:#111113;--bone:#f3f1ec;--azul:#0384c6;--azul2:#33a7e3;--wa:#25D366;--sb:env(safe-area-inset-bottom);--st:env(safe-area-inset-top)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+html{overflow-x:hidden;overflow-x:clip}body{max-width:100vw;margin:0;background:var(--ink);color:var(--bone);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}img{display:block;max-width:100%}
+.w{max-width:1400px;margin:0 auto;padding:0 20px}@media(min-width:640px){.w{padding:0 32px}}
+.t{font-family:Archivo,system-ui,sans-serif;font-stretch:106%;font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:-.01em;margin:0;overflow-wrap:break-word}@media(min-width:640px){.t{font-stretch:125%}}
+.t em{font-style:italic;color:var(--azul)}
+.lb{font-family:Archivo,sans-serif;font-stretch:110%;font-weight:600;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.55);display:flex;align-items:center;gap:12px;margin:0}.lb:before{content:"";width:34px;height:1px;background:var(--azul)}
+.muted{color:rgba(255,255,255,.62)}.ts{text-shadow:0 1px 2px rgba(0,0,0,.55),0 2px 14px rgba(0,0,0,.45)}.ts .b1,.ts .b3{text-shadow:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:14px 26px;font:600 .7rem Archivo,sans-serif;font-stretch:115%;letter-spacing:.2em;text-transform:uppercase;transition:.3s;border:1px solid transparent;text-align:center}
+.b1{background:var(--bone);color:var(--ink)}.b1:hover{background:var(--azul);color:#fff}.b2{border-color:rgba(255,255,255,.3)}.b2:hover{background:var(--bone);color:var(--ink)}.b3{background:var(--azul);color:#fff}.b3:hover{background:var(--azul2)}.bw{background:var(--wa);color:#fff}.btn:disabled{opacity:.4;cursor:not-allowed}
+.sm{min-height:0;padding:11px 14px;font-size:.6rem}
+:focus-visible{outline:2px solid var(--azul2);outline-offset:2px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}.rv.on{opacity:1;transform:none}
+section.pg{display:none}section.pg.on{display:block}
+.fr{position:relative}.fr:before,.fr:after{content:"";position:absolute;width:18px;height:18px;border-color:rgba(255,255,255,.6);z-index:2;pointer-events:none}.fr:before{top:10px;left:10px;border-top:1px solid;border-left:1px solid}.fr:after{bottom:10px;right:10px;border-bottom:1px solid;border-right:1px solid}
+.sc{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 20px 6px}.sc::-webkit-scrollbar{display:none}.sc>*{scroll-snap-align:start;flex:none}@media(min-width:640px){.sc{padding:0 32px 6px}}
+.in{width:100%;background:var(--i8);border:1px solid rgba(255,255,255,.1);padding:13px 15px;font:16px Manrope,sans-serif;color:var(--bone);border-radius:2px;outline:0}.in:focus{border-color:var(--azul)}
+.fl{display:block}.fl>span{display:block;margin-bottom:7px;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6)}.er{color:#f87171;font-size:.85rem;margin-top:5px;display:block}
+.box{border:1px solid rgba(255,255,255,.1);padding:18px;background:var(--i9)}@media(min-width:640px){.box{padding:24px}}
+.al{padding:12px 14px;font-size:.9rem;border:1px solid;margin:0 0 12px}.al.e{border-color:rgba(239,68,68,.4);background:rgba(239,68,68,.1);color:#fecaca}.al.o{border-color:rgba(16,185,129,.4);background:rgba(16,185,129,.1);color:#a7f3d0}.al.i{border-color:rgba(255,255,255,.15);background:rgba(255,255,255,.05);color:rgba(255,255,255,.75)}
+.st{font:600 .54rem Archivo;letter-spacing:.18em;text-transform:uppercase;padding:5px 8px;flex:none;display:inline-block}.s-pendente,.s-novo,.s-recebido{background:rgba(251,191,36,.15);color:#fde68a}.s-confirmada,.s-andamento{background:rgba(3,132,198,.2);color:var(--azul2)}.s-recusada,.s-arquivado,.s-cancelado{background:rgba(255,255,255,.08);color:rgba(255,255,255,.5)}.s-em_analise{background:rgba(56,189,248,.15);color:#bae6fd}.s-necessita_contato{background:rgba(249,115,22,.15);color:#fed7aa}.s-desativado{background:rgba(239,68,68,.15);color:#fecaca}.s-concluida,.s-convertido,.s-entregue{background:rgba(16,185,129,.15);color:#a7f3d0}
+.pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 16px}.pills button{flex:none;border:1px solid rgba(255,255,255,.15);padding:10px 15px;font-size:.88rem;color:rgba(255,255,255,.6);min-height:44px}.pills button.on{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.tabs{display:flex;gap:24px;overflow-x:auto;border-bottom:1px solid rgba(255,255,255,.1);scrollbar-width:none}.tabs button{flex:none;padding:4px 0 15px;font:600 .62rem Archivo;font-stretch:110%;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.4);min-height:44px}.tabs button.on{color:#fff;box-shadow:inset 0 -2px var(--azul)}
+.g2c{display:grid;gap:16px}@media(min-width:640px){.g2c{grid-template-columns:1fr 1fr}.g2c .c2{grid-column:span 2}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.art{font:800 1.05rem/1.7 Archivo;font-stretch:110%;text-transform:uppercase;color:rgba(255,255,255,.8);margin:10px 0 0;max-width:900px}.art i{font-style:normal;color:var(--azul2);margin:0 8px}.art span{display:inline-block;max-width:100%}
+.prm{display:grid;gap:40px;align-items:center}@media(min-width:1024px){.prm{grid-template-columns:1fr 1.1fr;gap:80px}}
+.gth{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:10px}.gth button{aspect-ratio:1;background:var(--i8) center/cover;border:1px solid rgba(255,255,255,.12);opacity:.6}.gth button.on{opacity:1;border-color:var(--azul2)}
+.bdg{position:absolute;right:12px;top:12px;background:rgba(0,0,0,.72);padding:5px 9px;font:600 .55rem Archivo;letter-spacing:.22em;text-transform:uppercase;color:#fff;z-index:2}.vlt{display:inline-flex;align-items:center;gap:12px;min-height:44px;margin:0 0 26px;font:600 .62rem Archivo;font-stretch:110%;letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.6);transition:color .3s}.vlt:hover{color:#fff}.vlt i{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid rgba(255,255,255,.15);background:rgba(0,0,0,.2);font-style:normal;font-size:1rem;transition:border-color .3s}.vlt:hover i{border-color:rgba(255,255,255,.6)}
+.efw{display:flex;justify-content:center;border:1px solid rgba(255,255,255,.1);background:var(--i8);margin-top:14px}.efi{position:relative;display:inline-block;max-width:100%;cursor:crosshair;touch-action:none;user-select:none}.efi img{display:block;max-height:60vh;width:auto;max-width:100%;pointer-events:none}
+.efi b{position:absolute;width:56px;height:56px;transform:translate(-50%,-50%);border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 2px rgba(3,132,198,.9),0 0 20px rgba(0,0,0,.6);pointer-events:none}.efi b:after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px;border-radius:50%;background:var(--azul)}
+.pvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px;align-items:start}.pvs .pv{background:var(--i8) no-repeat;cursor:grab;touch-action:none}.pvs figure{margin:0}.pvs figcaption{font-size:.7rem;color:rgba(255,255,255,.45);margin-top:6px}.pvs .lg{grid-column:1/-1}
+.fgr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}@media(min-width:768px){.fgr{grid-template-columns:repeat(4,minmax(0,1fr))}}.fgr button{border:1px solid rgba(255,255,255,.1);background:var(--i9);padding:8px;text-align:left}.fgr button div{aspect-ratio:4/5;background:var(--i8) no-repeat}.fgr p{margin:8px 0 0;font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pgr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}@media(min-width:640px){.pgr{grid-template-columns:repeat(3,minmax(0,1fr))}}.pgr button{border:1px solid rgba(255,255,255,.15);padding:10px 8px;font-size:.86rem;color:rgba(255,255,255,.7);min-height:44px}.pgr button.on{border-color:var(--azul);background:rgba(3,132,198,.15);color:#fff}.kg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}@media(min-width:900px){.kg{grid-template-columns:repeat(3,minmax(0,1fr))}}.kc{border:1px solid rgba(255,255,255,.1);background:var(--i9);padding:14px;text-align:left;display:block;min-width:0}.kc b{display:block;font:900 2.3rem/1 Archivo;font-stretch:125%;color:var(--azul2)}.kc.dest{border-color:rgba(251,191,36,.5)}.kc.dest b{color:#fcd34d}.kc span{display:block;font-weight:600;margin-top:8px;line-height:1.2}.kc small{display:block;font-size:.72rem;color:rgba(255,255,255,.45);margin-top:4px;line-height:1.3}
+.s-comp{background:rgba(139,92,246,.15);color:#ddd6fe}.cal .d.cp{background:rgba(139,92,246,.1);color:#ddd6fe;box-shadow:inset 0 0 0 1px rgba(167,139,250,.4)}.cal .d{position:relative}.cpd{position:absolute;left:50%;bottom:5px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#c4b5fd}.cpb{display:flex;gap:10px;align-items:flex-start;border:1px solid rgba(167,139,250,.3);background:rgba(139,92,246,.05);padding:10px;margin-top:8px;font-size:.88rem}.lk{color:var(--azul2);text-decoration:underline;font-size:.8rem;min-height:36px}
+.sm-only{display:inline-block}.lg-only{display:none}@media(min-width:640px){.sm-only{display:none}.lg-only{display:inline-block}}.li .dt{width:52px;text-align:center;flex:none}.li .dt b{display:block;font:800 1.4rem/1 Archivo;font-stretch:120%}.li .dt small{display:block;margin-top:3px;font-size:.56rem;letter-spacing:.08em;opacity:.5}
+#pn .lg,#ct .lg{display:flex!important;flex-wrap:wrap;gap:6px 18px}#pn .lg span,#ct .lg span{white-space:nowrap}.ic{display:flex;align-items:center;justify-content:center;color:#fff}.ic svg{width:50%;height:50%;filter:drop-shadow(0 0 14px rgba(3,132,198,.5));transition:transform .5s,color .5s;position:relative;z-index:1}.sco .im.ic svg{width:42%;height:42%}.sco .im.ic b{position:absolute;right:-4px;bottom:-30px;font:900 9rem/1 Archivo;color:rgba(255,255,255,.05)}
+a:hover .ic svg,button:hover .ic svg,.sco:hover .ic svg{transform:scale(1.1);color:var(--azul2)}.sv .th.ic{transform:none!important}
+.tgr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}@media(min-width:640px){.tgr{grid-template-columns:repeat(3,minmax(0,1fr))}}.tgr button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:104px;padding:12px 8px;border:1px solid rgba(255,255,255,.12);background:var(--i9);font-size:.8rem;line-height:1.2;color:rgba(255,255,255,.75);text-align:center;transition:transform .15s,border-color .3s}.tgr button:active{transform:scale(.97)}.tgr button i{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.06);color:var(--azul2)}.tgr button i svg{width:24px;height:24px}.tgr button.on{border-color:var(--azul);background:rgba(3,132,198,.15);color:#fff}.tgr button.on i{background:var(--azul);color:#fff}.tgr em{position:absolute;right:6px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--azul);font-style:normal;font-size:.7rem;display:flex;align-items:center;justify-content:center}
+.ata{padding:56px 0;border-bottom:1px solid rgba(255,255,255,.05);background:var(--ink);position:relative;z-index:5}@media(min-width:640px){.ata{padding:80px 0}}.ath{display:flex;flex-direction:column;gap:8px}@media(min-width:640px){.ath{flex-direction:row;align-items:flex-end;justify-content:space-between}}.ath h2{font-size:clamp(2rem,8.5vw,3.75rem);margin-top:16px}.ath>p{max-width:360px;font-size:.88rem;margin:0}
+.ata ul{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(min-width:1024px){.ata ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+.atc{position:relative;display:flex;flex-direction:column;height:100%;min-height:190px;padding:16px;border:1px solid rgba(255,255,255,.1);background:var(--i9);transition:border-color .3s,transform .25s}@media(min-width:640px){.atc{min-height:220px;padding:24px}}.atc:hover{border-color:rgba(255,255,255,.35);transform:translateY(-4px)}.atc:active{transform:scale(.97)}
+.atc i{position:relative;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.06);color:var(--azul2);transition:background .3s,color .3s}.atc i svg{width:28px;height:28px}.atc:hover i{background:var(--azul);color:#fff;animation:mexe .5s}@keyframes mexe{25%{transform:rotate(-8deg) scale(1.08)}75%{transform:rotate(8deg) scale(1.08)}}
+.atc.dest{border-color:rgba(3,132,198,.6);background:radial-gradient(circle at 85% 0%,rgba(3,132,198,.3),transparent 60%),#0b0b0d}.atc.dest i{background:var(--azul);color:#fff}.atc.dest i:before{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(3,132,198,.4);animation:pulsa 2.4s infinite}@keyframes pulsa{0%{transform:scale(1);opacity:.8}75%,100%{transform:scale(1.9);opacity:0}}
+.atc.wh i{background:rgba(37,211,102,.15);color:#4fe08a}.atc.wh:hover{border-color:rgba(37,211,102,.6)}.atc.wh:hover i{background:#25D366;color:#fff}
+.atc strong{margin-top:16px;font:800 clamp(.95rem,4.3vw,1.35rem)/1.15 Archivo;font-stretch:112%;text-transform:uppercase;overflow-wrap:anywhere}.atc small{margin-top:6px;font-size:.75rem;line-height:1.35;color:rgba(255,255,255,.55)}@media(min-width:640px){.atc small{font-size:.88rem}}
+.atc .en{margin-top:auto;padding-top:16px;font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.4);transition:color .3s}.atc:hover .en{color:#fff}.atc .mu{position:absolute;right:12px;top:12px;background:var(--azul);padding:4px 8px;font:700 .5rem Archivo;letter-spacing:.15em;text-transform:uppercase}
+@media(prefers-reduced-motion:reduce){.atc,.atc i,.atc.dest i:before{animation:none!important;transition:none!important}}.pjw{width:72vw;max-width:300px}.pjw .cd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s}.pjw .cd img.lido,.pjw .cd img.cp{opacity:1}.pjw .cd img.cp{transition:none}#pjsc,#pjsc2{scroll-padding-inline:20px}@media(min-width:640px){#pjsc,#pjsc2{scroll-padding-inline:32px}}.pjw .cd .vv{display:flex;align-items:center;gap:8px;margin-top:12px;font:600 .58rem Archivo;letter-spacing:.25em;text-transform:uppercase;color:var(--azul2)}
+.ata.topo{padding-top:112px}@media(min-width:640px){.ata.topo{padding-top:128px}}
+.pc.pk .im{aspect-ratio:9/10;background:var(--i8) center/cover}.pc.pk .im:after{display:none}.pc.pk .bd{padding:12px}.pc.pk h3{font-size:.82rem;line-height:1.15;font-stretch:110%}.pc.pk p{flex:none;margin:6px 0 0;font-size:.75rem;line-height:1.35}.pc.pk .il{display:block;margin-top:6px;font-size:.65rem;color:rgba(255,255,255,.35)}.pc.pk .pr{margin-top:auto;padding-top:12px;font:800 1rem/1 Archivo;color:var(--azul2)}.pc.pk .vr{margin-top:10px;font:600 .62rem Archivo;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.5)}.pc.pk:hover .vr{color:#fff}@media(min-width:640px){.pc.pk .bd{padding:16px}.pc.pk h3{font-size:1rem}.pc.pk p{font-size:.85rem}.pc.pk .pr{font-size:1.1rem}}
+</style>
+</head>
+<body>
+
+<!-- CABEÇALHO -->
+<style>
+#demo{background:var(--azul);color:#fff;font-size:.74rem;text-align:center;padding:calc(6px + var(--st)) 12px 6px;position:relative;z-index:61}
+header{position:sticky;top:0;z-index:60;transition:.4s;background:linear-gradient(#000c,#0000)}header.s{background:rgba(5,5,5,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+.hd{height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px}.hd img{height:34px;width:auto}
+nav.dk{display:none;gap:2px}nav.dk a{font:600 .62rem Archivo,sans-serif;font-stretch:110%;letter-spacing:.26em;text-transform:uppercase;padding:8px 10px;color:rgba(255,255,255,.55)}nav.dk a.on,nav.dk a:hover{color:#fff}nav.dk a.on{box-shadow:inset 0 -1px var(--azul)}
+.ib{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.15)}.ib.on{border-color:var(--azul)}
+.hb{width:44px;height:44px;position:relative}.hb i{position:absolute;left:10px;width:24px;height:1px;background:#fff;transition:.3s}.hb i:first-child{top:17px}.hb i:last-child{top:27px}.mo .hb i:first-child{top:22px;transform:rotate(45deg)}.mo .hb i:last-child{top:22px;transform:rotate(-45deg)}
+#mm{position:fixed;inset:0;z-index:55;background:var(--ink);padding:calc(120px + var(--st)) 24px calc(20px + var(--sb));display:flex;flex-direction:column;overflow-y:auto;clip-path:inset(0 0 100% 0);transition:clip-path .6s cubic-bezier(.76,0,.24,1)}.mo #mm{clip-path:inset(0)}
+#mm a.it{display:flex;align-items:baseline;gap:16px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.06)}#mm a.it b{font:600 .65rem Archivo;letter-spacing:.2em;color:var(--azul)}#mm a.it span{font-size:1.65rem}
+.hbtn{display:none}@media(min-width:1200px){nav.dk{display:flex}.hb{display:none}}@media(min-width:640px){.hbtn{display:inline-flex;min-height:0;padding:12px 18px}}
+</style>
+
+<header id="hdr"><div class="w hd">
+  <a href="#inicio" aria-label="Início"><img src="img/logo.png" alt="Freitas Maker"></a>
+  <nav class="dk" aria-label="Navegação principal" id="navd"></nav>
+  <div style="display:flex;align-items:center;gap:8px">
+    
+    <a href="#reservas" class="btn b1 hbtn">Reserve sua data</a>
+    <button class="hb" id="hb" aria-label="Abrir menu"><i></i><i></i></button>
+  </div>
+</div></header>
+<div id="mm"><nav id="mmn" aria-label="Menu"></nav>
+  <div style="margin-top:auto;display:grid;gap:10px;padding-top:20px">
+    <a href="#reservas" class="btn b3">Reserve sua data</a>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><a class="btn b2" href="https://wa.me/5535998917980" target="_blank" rel="noopener">WhatsApp</a><a class="btn b2" href="https://www.instagram.com/freiitasmaker/" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+</div>
+
+<main>
+<!-- ═════════ INÍCIO ═════════ -->
+<section class="pg" id="p-inicio">
+<style>
+.hero{position:relative;height:calc(100svh - 30px);min-height:600px;margin-top:-68px;overflow:hidden}
+.hero .sl{position:absolute;inset:0;background-size:cover;background-position:50% 30%;opacity:0;transform:scale(1.12);transition:opacity 1.6s,transform 7s linear}.hero .sl.on{opacity:1;transform:scale(1.02)}
+.hero .gr{position:absolute;inset:0;background:linear-gradient(to top,var(--ink),rgba(5,5,5,.5),rgba(5,5,5,.3)),radial-gradient(ellipse at center,transparent 30%,rgba(0,0,0,.75))}
+.lbx{position:absolute;left:0;right:0;height:4.5%;background:var(--ink);z-index:3;animation:lbx 1.4s cubic-bezier(.76,0,.24,1)}.lbx.a{top:0}.lbx.b{bottom:0}@keyframes lbx{from{height:50%}}
+.cam{position:absolute;left:32px;right:32px;top:calc(4.5% + 76px);z-index:3;display:none;justify-content:space-between;font-size:.65rem;font-weight:700;letter-spacing:.25em;color:rgba(255,255,255,.7)}.cam i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ef4444;margin-right:8px;animation:bl 1.4s infinite}@keyframes bl{50%{opacity:.15}}@media(min-width:640px){.cam{display:flex}}
+.hc{position:relative;z-index:4;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:calc(4.5% + 52px)}
+.hc h1{font-size:9.6vw;max-width:1100px}@media(min-width:640px){.hc h1{font-size:clamp(4.4rem,7vw,6.6rem)}}
+.hc h1 span{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:4px}.hc h1 span>*{display:inline-block;animation:up .9s cubic-bezier(.16,1,.3,1) backwards}@keyframes up{from{transform:translateY(110%)}}
+.hc p.sub{max-width:560px;margin:20px 0 0;color:rgba(255,255,255,.82);animation:fd 1s 1.4s backwards}.hc .cta{display:flex;flex-direction:column;gap:12px;margin-top:28px;animation:fd 1s 1.6s backwards}@media(min-width:640px){.hc .cta{flex-direction:row}}@keyframes fd{from{opacity:0;transform:translateY(14px)}}
+.mq{overflow:hidden;border-block:1px solid rgba(255,255,255,.1);background:var(--i9);padding:20px 0}.mq div{display:flex;width:max-content;gap:40px;animation:mq 40s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.mq span{display:flex;align-items:center;gap:40px;font-size:clamp(1.4rem,4vw,2.3rem);color:rgba(255,255,255,.85);white-space:nowrap}.mq span:after{content:"";width:10px;height:10px;background:var(--azul);transform:rotate(45deg)}
+.sec{padding:96px 0;border-top:1px solid rgba(255,255,255,.05)}@media(min-width:640px){.sec{padding:130px 0}}
+.h2{font-size:9vw;margin-top:18px}@media(min-width:640px){.h2{font-size:clamp(3.4rem,5.5vw,4.6rem)}}
+.g2{display:grid;gap:48px;align-items:center}@media(min-width:1024px){.g2{grid-template-columns:1.1fr 1fr;gap:80px}}
+.ph{aspect-ratio:4/5;background-size:cover;background-position:center top}
+.sv{list-style:none;padding:0;margin:48px 0 0;border-top:1px solid rgba(255,255,255,.1)}
+.sv a{display:grid;grid-template-columns:88px minmax(0,1fr) 44px;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.1)}@media(min-width:640px){.sv a{grid-template-columns:50px 160px minmax(0,1fr) 44px;gap:28px}}
+.sv .n{display:none;font:600 .7rem Archivo;letter-spacing:.2em;color:var(--azul)}@media(min-width:640px){.sv .n{display:block}}
+.sv .th{aspect-ratio:4/3;background:var(--i8) center/cover;transition:transform .7s}.sv a:hover .th{transform:scale(1.06)}.sv a:hover h3{color:var(--azul2)}
+.sv h3{font:800 1.05rem/1.15 Archivo;font-stretch:118%;text-transform:uppercase;margin:0;transition:.3s}@media(min-width:640px){.sv h3{font-size:1.45rem}}.sv p{margin:6px 0 0;font-size:.88rem;color:rgba(255,255,255,.5)}
+.ar{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.15)}.sv a:hover .ar{background:var(--azul);border-color:var(--azul)}
+.ty{background:radial-gradient(circle at 80% 10%,rgba(3,132,198,.35),transparent 55%),linear-gradient(150deg,#141417,#050505);position:relative;overflow:hidden}.ty b{position:absolute;right:-4px;bottom:-14%;font:800 4.5rem/1 Archivo;font-stretch:125%;color:rgba(255,255,255,.07)}
+.cd{width:72vw;max-width:340px;aspect-ratio:9/16;position:relative;overflow:hidden;background:var(--i8) center/cover;text-align:left;display:block}.cd:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.9),rgba(0,0,0,.05) 55%)}
+.cd .cx{position:absolute;left:0;right:0;bottom:0;padding:18px;z-index:3}.cd h4{margin:0;font:800 1rem/1.15 Archivo;font-stretch:115%;text-transform:uppercase}.cd p{margin:6px 0 0;font-size:.8rem;color:rgba(255,255,255,.75)}.cd small{font:600 .58rem Archivo;letter-spacing:.25em;text-transform:uppercase;color:var(--azul2);display:block;margin-bottom:8px}
+.ctl{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.ctl div{display:flex;gap:8px}.ctl button{width:44px;height:44px;border:1px solid rgba(255,255,255,.15)}.ctl button:hover{background:var(--bone);color:var(--ink)}
+.prg{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:640px){.prg{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}@media(min-width:1024px){.prg{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pc{display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.1);background:var(--i9);transition:.3s;text-align:left}.pc:hover{border-color:rgba(255,255,255,.3)}
+.pc .im{aspect-ratio:4/5;background:var(--i8) center/cover;position:relative}.pc .im:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.7),transparent 45%)}
+.pc .im span{position:absolute;left:16px;bottom:14px;z-index:2;font:600 .6rem Archivo;letter-spacing:.25em;text-transform:uppercase}
+.pc .bd{padding:20px;display:flex;flex-direction:column;flex:1}.pc h3{margin:0;font:800 1.25rem/1.1 Archivo;font-stretch:115%;text-transform:uppercase}.pc p{flex:1;font-size:.9rem;color:rgba(255,255,255,.6)}
+.ig{display:flex;align-items:center;gap:16px;border:1px solid rgba(255,255,255,.1);padding:12px 22px 12px 12px;width:fit-content}.ig img{width:62px;height:62px;border-radius:50%;box-shadow:0 0 0 2px var(--ink),0 0 0 4px var(--azul)}
+.final{position:relative;overflow:hidden;text-align:center;padding:110px 0 140px;border-top:1px solid rgba(255,255,255,.05)}.final:before{content:"";position:absolute;left:-25%;right:-25%;top:50%;height:600px;transform:translateY(-50%);background:radial-gradient(ellipse at center,rgba(3,132,198,.18),transparent 60%)}
+.final .lb{justify-content:center}.final .cta{display:flex;flex-direction:column;gap:12px;max-width:760px;margin:48px auto 0;position:relative}@media(min-width:640px){.final .cta{flex-direction:row;justify-content:center}}
+.strip{background:var(--azul)}.strip .w{display:flex;flex-direction:column;gap:18px;padding-block:40px}@media(min-width:640px){.strip .w{flex-direction:row;align-items:center;justify-content:space-between}}
+</style>
+<section class="ata topo" aria-labelledby="titulo-atalhos"><div class="w"><div class="ath"><div><p class="lb">Comece por aqui</p><h2 class="t" id="titulo-atalhos">O que você <em>precisa?</em></h2></div><p class="muted">Toque em uma opção. Tudo leva no máximo alguns passos.</p></div><ul><li class="rv"><a href="#reservas" class="atc dest" data-atalho="Agendar uma data"><b class="mu">Mais usado</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17.2h2"/></svg></i><strong>Agendar uma data</strong><small>Escolha o serviço e o dia em 3 passos</small><span class="en">Entrar →</span></a></li><li class="rv"><a href="#servicos" class="atc " data-atalho="Ver os serviços"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg></i><strong>Ver os serviços</strong><small>Shows, casamentos, vídeos e mais</small><span class="en">Entrar →</span></a></li><li class="rv"><a href="#portfolio" class="atc " data-atalho="Ver trabalhos"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="m10 9 5 3-5 3z"/></svg></i><strong>Ver trabalhos</strong><small>Fotos e vídeos já realizados</small><span class="en">Entrar →</span></a></li><li class="rv"><a href="#loja" class="atc " data-atalho="Lojinha"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.5H6.2zM9 8V6.5a3 3 0 0 1 6 0V8"/></svg></i><strong>Loja Freitas Maker</strong><small>Bonés e crachás personalizados</small><span class="en">Entrar →</span></a></li><li class="rv"><a href="https://wa.me/5535998917980?text=Ol%C3%A1%2C%20Freitas%20Maker!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="atc wh" data-atalho="Falar no WhatsApp" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.39 9.39 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.44-9.43a9.37 9.37 0 0 1 6.67 2.77 9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43zm8.03-17.46A11.3 11.3 0 0 0 12.05.7C5.79.7.7 5.79.7 12.05c0 2 .52 3.95 1.51 5.67L.6 23.6l6.02-1.58a11.33 11.33 0 0 0 5.42 1.38h.01c6.26 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02z"/></svg></i><strong>Falar no WhatsApp</strong><small>Tire suas dúvidas agora</small><span class="en">Abrir →</span></a></li></ul></div></section>
+<div class="sec"><div class="w"><div class="rv" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:44px"><div><p class="lb">Meus trabalhos</p><h2 class="t h2">Portfó<em>lio</em></h2></div><a href="#portfolio" class="btn b2">Ver portfólio completo →</a></div></div>
+<div class="w ctl"><p class="lb" style="margin:0;color:rgba(255,255,255,.5)">Projetos</p><div><button data-sc="pjsc2" data-d="-1" aria-label="Anterior">←</button><button data-sc="pjsc2" data-d="1" aria-label="Próximo">→</button></div></div><div class="sc" id="pjsc2"></div></div>
+<div class="sec"><div class="w">
+  <div class="rv" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px"><div><p class="lb">Loja Freitas Maker</p><h2 class="t h2">Vista a <em>marca</em></h2><p class="muted" style="max-width:560px;margin-top:20px">Produtos oficiais Freitas Maker e produtos personalizados para a sua empresa, equipe ou evento.</p></div><a href="#loja" class="btn b2">Ver a Loja Freitas Maker →</a></div>
+  <div class="prg" id="vitrine" style="margin-top:44px"></div>
+</div></div>
+
+<div class="hero">
+  <div id="slides"></div><div class="gr"></div><div class="lbx a"></div><div class="lbx b"></div>
+  <div class="cam"><span><i></i>REC</span><span id="tc">00:00:00:00</span></div>
+  <div class="w hc ts">
+    <p class="lb" style="margin-bottom:22px;color:rgba(255,255,255,.8)">Produtora audiovisual</p>
+    <h1 class="t" id="h1"></h1>
+    <p class="sub" id="hsub">Produção audiovisual, experiências cinematográficas e conteúdos que conectam marcas, artistas e pessoas.</p>
+    <div class="cta"><a href="#reservas" class="btn b1">Reserve sua data →</a><a href="#portfolio" class="btn b2">Conheça meu portfólio</a></div>
+  </div>
+</div>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+<div class="sec"><div class="w g2">
+  <div class="rv"><p class="lb">01 · Freitas Maker</p><h2 class="t h2">Não é só sobre gravar. É sobre <em>fazer sentir.</em></h2>
+    <p class="muted" style="max-width:560px;margin-top:28px;font-size:1.05rem">A Freitas Maker é uma produtora audiovisual que transforma shows, eventos, marcas e histórias de amor em conteúdo com linguagem cinematográfica. Da captação à edição, cada projeto é pensado para emocionar quem assiste e valorizar quem contrata.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:36px"><a href="#servicos" class="btn b1">Ver serviços →</a><a href="#sobre" class="btn b2">Quem sou eu</a></div></div>
+  <div class="rv" style="position:relative"><div class="fr ph" style="background-image:url(img/luan-gravando-mobile.webp)" role="img" aria-label="Luan Freitas gravando em evento"></div>
+    <div style="position:absolute;left:-14px;bottom:-22px;background:var(--azul);padding:18px 24px"><p style="margin:0;font:600 .58rem Archivo;letter-spacing:.25em;text-transform:uppercase;opacity:.8">Freitas Maker</p><p class="t" style="font-size:1.5rem;margin-top:4px">Produção audiovisual</p></div></div>
+</div></div>
+<div class="sec"><div class="w">
+  <div class="rv" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px"><div><p class="lb">02 · Serviços</p><h2 class="t h2">Escolha o que <em>você precisa</em></h2></div><a href="#servicos" class="btn b2">Todos os serviços →</a></div>
+  <ul class="sv" id="svl"></ul>
+</div></div>
+<div class="sec" style="background:var(--i9)">
+  <div class="w rv"><p class="lb">03 · Artistas e eventos</p><h2 class="t h2">Experiências que já <em>registramos</em></h2><p class="muted" style="max-width:620px;margin-top:22px">Shows, festivais, bastidores e produções especiais — registros reais de quem esteve lá para contar a história.</p>
+  <p class="lb" style="margin-top:36px;font-size:.56rem;color:rgba(255,255,255,.4)">Bastidores ao lado de</p><p class="art" id="art"></p>
+  <div class="tabs" id="xtabs" style="margin-top:28px"></div></div>
+  <div class="w ctl" style="margin-top:24px"><span></span><div><button data-sc="xsc" data-d="-1" aria-label="Anterior">←</button><button data-sc="xsc" data-d="1" aria-label="Próximo">→</button></div></div>
+  <div class="sc" id="xsc"></div>
+</div>
+<div class="sec"><div class="w g2">
+  <div class="rv"><div class="fr ph" style="background-image:url(img/trabalhos/luan-ensaio.webp)" role="img" aria-label="Luan Freitas"></div></div>
+  <div class="rv"><p class="lb">04 · O fundador</p><h2 class="t h2">Luan <em>Freitas</em></h2>
+    <p class="muted" style="font-size:1.05rem;margin-top:24px">Venho construindo minha trajetória no empreendedorismo audiovisual, transformando momentos, marcas e experiências em histórias visuais.</p>
+    <p class="muted" style="font-size:1.05rem">Acredito que cada projeto merece um olhar único. Meu trabalho vai além de registrar imagens: é sobre capturar emoções, transmitir sensações e criar conteúdos que conectam pessoas.</p>
+    <a href="#sobre" class="btn b2" style="margin-top:28px">Conheça minha história →</a></div>
+</div></div>
+
+<div class="sec"><div class="w rv" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px">
+  <div><p class="lb">05 · Instagram</p><h2 class="t h2">Acompanhe nosso <em>trabalho</em></h2></div>
+  <a class="ig" href="https://www.instagram.com/freiitasmaker/" target="_blank" rel="noopener"><img src="img/perfil.png" alt="Perfil @freiitasmaker"><span><b style="font:800 1.1rem Archivo;font-stretch:115%">@freiitasmaker</b><br><small class="muted" style="letter-spacing:.2em;text-transform:uppercase;font-size:.6rem">Seguir no Instagram</small></span></a>
+</div><div class="w" style="margin-top:24px"><a href="https://www.instagram.com/freiitasmaker/" target="_blank" rel="noopener" class="btn b3">Seguir no Instagram</a></div></div>
+<div class="final-slot"></div>
+</section>
+
+<!-- ═════════ SERVIÇOS ═════════ -->
+<section class="pg" id="p-servicos">
+<style>
+.ph2{padding:120px 0 60px;position:relative;overflow:hidden}@media(min-width:640px){.ph2{padding:170px 0 90px}}
+.ph2 .bg{position:absolute;inset:0;background:center 30%/cover;opacity:.4}.ph2 .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(5,5,5,.5),rgba(5,5,5,.7),var(--ink))}
+.ph2 h1{font-size:9vw;margin-top:22px;max-width:1000px}@media(min-width:640px){.ph2 h1{font-size:clamp(4rem,7vw,6rem)}}
+.scg{display:grid;gap:16px;padding-bottom:90px}@media(min-width:768px){.scg{grid-template-columns:1fr 1fr}}
+.sco{border:1px solid rgba(255,255,255,.1);background:var(--i9);display:flex;flex-direction:column}.sco .im{aspect-ratio:16/10;background:center/cover;position:relative}.sco .im:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--i9),transparent 60%)}
+.sco .im span{position:absolute;left:20px;bottom:12px;z-index:2;font-size:2.8rem}.sco .bd{padding:24px;display:flex;flex-direction:column;flex:1}@media(min-width:640px){.sco .bd{padding:32px}}
+.sco h2{font:800 1.5rem/1.1 Archivo;font-stretch:118%;text-transform:uppercase;margin:0}.sco p{flex:1;color:rgba(255,255,255,.6)}
+</style>
+<div class="ph2"><div class="bg" style="background-image:url(img/luan-show-noite.webp)"></div><div class="w rv ts" style="position:relative"><p class="lb" style="color:rgba(255,255,255,.75)">Escolha o que você precisa</p><h1 class="t">Nossos <em>serviços</em></h1><p style="max-width:600px;margin-top:24px;font-size:1.05rem;color:rgba(255,255,255,.8)">Cada formato é pensado para um objetivo. Escolha o seu e solicite sua data — a resposta vem direto do Luan.</p></div></div>
+<div class="w scg" id="scg"></div><div class="final-slot"></div>
+</section>
+
+<!-- ═════════ PORTFÓLIO ═════════ -->
+<section class="pg" id="p-portfolio">
+<style>.pgr{display:grid;grid-template-columns:1fr 1fr;gap:8px}@media(min-width:768px){.pgr{grid-template-columns:repeat(3,1fr);gap:16px}}@media(min-width:1100px){.pgr{grid-template-columns:repeat(4,1fr)}}.pgr .cd{width:100%;max-width:none}.vz{border:1px dashed rgba(255,255,255,.15);padding:70px 24px;text-align:center}</style>
+<div class="ph2"><div class="w rv"><p class="lb">Meus trabalhos</p><h1 class="t">Portfó<em>lio</em></h1><p class="muted" style="max-width:600px;margin-top:24px;font-size:1.05rem">Produções reais da Freitas Maker. Filtre por categoria e toque em qualquer trabalho para ver.</p></div></div>
+<div id="pjx" style="margin-bottom:80px"><div class="w ctl"><p class="lb" style="margin:0;color:rgba(255,255,255,.5)">Projetos</p><div><button data-sc="pjsc" data-d="-1" aria-label="Anterior">←</button><button data-sc="pjsc" data-d="1" aria-label="Próximo">→</button></div></div><div class="sc" id="pjsc"></div></div><div class="w" style="padding-bottom:90px"><div class="pills" id="pch"></div><div id="pgr"></div></div><div class="final-slot"></div>
+</section>
+
+<!-- ═════════ LOJINHA ═════════ -->
+<section class="pg" id="p-loja">
+<div class="ph2"><div class="w rv"><p class="lb">Loja Freitas Maker</p><h1 class="t">Vista a <em>marca</em></h1><p class="muted" style="max-width:600px;margin-top:24px;font-size:1.05rem">Produtos oficiais da Freitas Maker e produtos personalizados com a identidade da sua marca, equipe ou evento.</p></div></div>
+<div class="w" style="padding-bottom:90px"><div class="prg" id="lojag"></div>
+  <div class="box" style="margin-top:56px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center"><div><p class="t" style="font-size:1.3rem">Quer um produto com a sua marca?</p><p class="muted" style="margin:8px 0 0;font-size:.9rem">Fale com a gente e monte o pedido ideal para sua empresa, equipe ou evento.</p></div><a class="btn bw" target="_blank" rel="noopener" href="https://wa.me/5535998917980?text=Ol%C3%A1%2C%20Freitas%20Maker!%20Vim%20pela%20Loja%20Freitas%20Maker%20e%20quero%20um%20produto%20personalizado.">Falar no WhatsApp</a></div>
+</div>
+</section>
+
+<!-- ═════════ PRODUTO ═════════ -->
+<section class="pg" id="p-produto">
+<style>.pd{display:grid;gap:40px;padding:110px 0 100px}@media(min-width:1024px){.pd{grid-template-columns:1.05fr 1fr;gap:64px;padding-top:150px}}.pd h1{font-size:9vw}@media(min-width:640px){.pd h1{font-size:3rem}}
+.pers{border-left:2px solid var(--azul);background:rgba(3,132,198,.06);padding:14px 16px;margin-top:22px}.qt{display:flex}.qt button{width:44px;border:1px solid rgba(255,255,255,.1);background:var(--i8)}.qt input{text-align:center;width:70px}
+.ent{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ent button{border:1px solid rgba(255,255,255,.15);padding:12px 4px;font-size:.88rem;color:rgba(255,255,255,.6)}.ent button.on{border-color:var(--azul);background:rgba(3,132,198,.15);color:#fff}
+.ok{width:64px;height:64px;border-radius:50%;background:var(--azul);margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:1.8rem;animation:pop .5s cubic-bezier(.3,1.6,.5,1)}@keyframes pop{from{transform:scale(0)}}</style>
+<div class="w pd" id="pdw"></div>
+</section>
+
+<!-- ═════════ SOBRE ═════════ -->
+<section class="pg" id="p-sobre">
+<style>.sb1{padding-top:110px;display:grid;gap:40px;align-items:end}@media(min-width:1024px){.sb1{grid-template-columns:1fr 1fr;padding-top:150px}}.sb1 h1{font-size:9.4vw;margin-top:22px}@media(min-width:640px){.sb1 h1{font-size:clamp(4rem,6.5vw,5.6rem)}}
+.sbph{aspect-ratio:4/5;background:center top/cover;position:relative}.sbph:before{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--ink),transparent 50%)}.sbph .cp{position:absolute;left:20px;right:20px;bottom:20px;display:flex;justify-content:space-between;align-items:flex-end;z-index:3}
+.hist{display:grid;gap:40px}@media(min-width:1024px){.hist{grid-template-columns:.8fr 1.2fr}}.hist p.big{font:700 1.5rem/1.35 Archivo;font-stretch:110%;margin:0 0 24px}.hist p{font-size:1.1rem}</style>
+<div class="w sb1"><div class="rv"><p class="lb">Quem está por trás da Freitas Maker?</p><h1 class="t">Por trás das lentes, <em>uma história.</em></h1></div>
+  <div class="rv"><div class="fr sbph" style="background-image:url(img/trabalhos/luan-ensaio.webp)" role="img" aria-label="Luan Freitas"><div class="cp ts"><div><p class="t" style="font-size:1.8rem">Luan Freitas</p><p style="margin:8px 0 0;font:600 .58rem Archivo;letter-spacing:.25em;text-transform:uppercase;opacity:.75">Fundador · Freitas Maker</p></div></div></div></div></div>
+<div class="sec" style="border:0"><div class="w hist"><div class="rv"><p class="lb">Minha história</p></div>
+  <div class="rv"><p class="big">Sou Luan Freitas, fundador da Freitas Maker.</p><p class="muted">Venho construindo minha trajetória no empreendedorismo audiovisual, transformando momentos, marcas e experiências em histórias visuais.</p><p class="muted">Acredito que cada projeto merece um olhar único. Meu trabalho vai além de registrar imagens: é sobre capturar emoções, transmitir sensações e criar conteúdos que conectam pessoas.</p><p class="muted">A Freitas Maker nasceu dessa paixão por criar, produzir e transformar ideias em experiências audiovisuais.</p></div></div></div>
+<div class="sec" style="border:0"><div class="w prm"><div class="rv"><div class="fr" style="aspect-ratio:2/3;max-height:640px;background:var(--i8) center/cover;background-image:url(img/trabalhos/premio-acaitp.webp)" role="img" aria-label="Luan Freitas recebendo o prêmio Empresa do Ano 2026 da ACAITP, representando a Freitas Hub"></div></div>
+  <div class="rv"><p class="lb">Conquistas</p><h2 class="t h2">Empresa do <em>Ano 2026</em></h2><p class="muted" style="font-size:1.05rem;margin-top:22px">Reconhecimento da ACAITP, recebido por Luan Freitas representando a Freitas Hub. Um marco que reflete a seriedade, a dedicação e o cuidado presentes em cada projeto.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid rgba(255,255,255,.1);padding-top:24px;margin-top:28px"><div><p class="t" style="font-size:2.2rem;color:var(--azul2)">2026</p><p class="muted" style="font-size:.85rem;margin:6px 0 0">Empresa do Ano · ACAITP</p></div><div><p class="t" style="font-size:2.2rem;color:var(--azul2)" id="nart">8</p><p class="muted" style="font-size:.85rem;margin:6px 0 0">artistas e duplas com quem já trabalhou nos bastidores</p></div></div></div></div></div>
+<div class="sec" style="background:var(--i9)"><div class="w rv"><p class="lb">Bastidores</p><h2 class="t h2">Momentos da <em>trajetória</em></h2><p class="muted" style="margin-top:20px">Produções, eventos e o dia a dia de quem está do outro lado da câmera.</p></div>
+  <div class="w ctl" style="margin-top:28px"><span></span><div><button data-sc="bsc" data-d="-1" aria-label="Anterior">←</button><button data-sc="bsc" data-d="1" aria-label="Próximo">→</button></div></div><div class="sc" id="bsc"></div></div>
+<div class="final-slot"></div>
+</section>
+
+<!-- ═════════ RESERVAS ═════════ -->
+<section class="pg" id="p-reservas">
+<style>.rs{max-width:1100px;margin:0 auto;padding:110px 20px 120px}@media(min-width:640px){.rs{padding:160px 32px 100px}}.rs h1{font-size:10vw;margin:20px 0 44px}@media(min-width:640px){.rs h1{font-size:4.6rem}}
+.stp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:0 0 40px}.stp li i{display:block;height:3px;background:rgba(255,255,255,.1);position:relative;overflow:hidden}.stp li i:after{content:"";position:absolute;inset:0;background:var(--azul);transform:scaleX(0);transform-origin:left;transition:.5s}.stp li.on i:after{transform:none}
+.stp li span{display:block;margin-top:10px;font:600 .56rem Archivo;letter-spacing:.22em;overflow-wrap:anywhere;text-transform:uppercase;color:rgba(255,255,255,.35)}.stp li.on span{color:#fff}.h3{font-size:clamp(1.9rem,7.5vw,3rem)}
+.op{display:grid;gap:10px;margin-top:28px}@media(min-width:640px){.op{grid-template-columns:1fr 1fr}}.op button{display:flex;gap:14px;align-items:center;border:1px solid rgba(255,255,255,.1);background:var(--i9);padding:10px;text-align:left}.op button.on{border-color:var(--azul);background:rgba(3,132,198,.1)}.op .th{width:80px;aspect-ratio:1;flex:none;background:center/cover}
+.op h4{margin:2px 0;font:800 .95rem/1.15 Archivo;font-stretch:112%;text-transform:uppercase}.op small{font:600 .56rem Archivo;letter-spacing:.2em;color:var(--azul2)}.op p{margin:0;font-size:.75rem;color:rgba(255,255,255,.5)}
+.bar{position:sticky;bottom:0;z-index:30;display:flex;gap:10px;margin:36px -20px 0;padding:14px 20px calc(14px + var(--sb));background:rgba(5,5,5,.92);backdrop-filter:blur(12px);border-top:1px solid rgba(255,255,255,.1)}@media(min-width:640px){.bar{position:static;margin:36px 0 0;padding:0;background:none;border:0}}.bar .b3{flex:1}@media(min-width:640px){.bar .b3{flex:none}}
+.cg{display:grid;gap:28px;margin-top:28px}@media(min-width:1024px){.cg{grid-template-columns:1.3fr 1fr}}
+.cal .hd2{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.cal .hd2 button{width:44px;height:44px;border:1px solid rgba(255,255,255,.15)}.cal .hd2 button:disabled{opacity:.25}.cal .m{font:800 1.1rem Archivo;font-stretch:118%;text-transform:uppercase}
+.cal .gd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.cal .dw{text-align:center;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.35);padding-bottom:6px}
+.cal .d{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-weight:700;background:var(--i8);position:relative}.cal .d:hover:not(:disabled){background:rgba(255,255,255,.1)}.cal .d:disabled{background:none;color:rgba(255,255,255,.2)}.cal .d.x{text-decoration:line-through 2px rgba(239,68,68,.8)}
+.cal .d.pa:after{content:"";position:absolute;bottom:5px;left:50%;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:#fcd34d}
+.cal .d.sel,.cal .d.sel:hover{background:var(--azul)!important;color:#fff}.cal .d.cf{background:rgba(3,132,198,.25);color:var(--azul2);box-shadow:inset 0 0 0 1px rgba(3,132,198,.6)}.cal .d.bq{background:rgba(239,68,68,.15);color:#fca5a5;box-shadow:inset 0 0 0 1px rgba(239,68,68,.4)}.cal .d.pd{background:rgba(251,191,36,.1);color:#fde68a;box-shadow:inset 0 0 0 1px rgba(251,191,36,.4)}
+.cal .d sup{position:absolute;top:3px;right:3px;background:#fbbf24;color:#000;border-radius:9px;font-size:.58rem;min-width:15px;height:15px;line-height:15px;text-align:center}
+.cal .lg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-size:.75rem;color:rgba(255,255,255,.5)}
+.note{border-left:2px solid var(--azul);background:rgba(3,132,198,.06);padding:14px 16px;font-size:.9rem;color:rgba(255,255,255,.75)}
+.rsm{max-width:380px;margin:30px auto 0;border:1px solid rgba(255,255,255,.1);padding:18px;text-align:left;font-size:.9rem}.rsm p{display:flex;justify-content:space-between;gap:14px;margin:6px 0}.rsm p span:first-child{color:rgba(255,255,255,.45)}</style>
+<div class="rs"><p class="lb">Reservas</p><h1 class="t">Reserve sua <em>data</em></h1><ol class="stp" id="stp"></ol><div id="wz"></div></div>
+</section>
+
+<!-- ═════════ CONTATO ═════════ -->
+<section class="pg" id="p-contato">
+<style>.ccg{display:grid;gap:14px;padding-bottom:110px}@media(min-width:768px){.ccg{grid-template-columns:repeat(3,minmax(0,1fr))}}.ccg h2{overflow-wrap:anywhere}@media(max-width:639px){.stp li span{letter-spacing:.08em}}@media(min-width:768px) and (max-width:1100px){.ccg h2{font-size:1.25rem!important}.ccg a{padding:22px}}.ccg a{display:block;border:1px solid rgba(255,255,255,.1);background:var(--i9);padding:28px;transition:.3s}.ccg a:hover{border-color:rgba(255,255,255,.4)}.ccg a.p{background:var(--azul);border-color:var(--azul)}
+.ccg h2{font:800 1.5rem Archivo;font-stretch:115%;text-transform:uppercase;margin:56px 0 10px}.ccg p{margin:0;font-size:.9rem;color:rgba(255,255,255,.65)}.ccg a.p p{color:rgba(255,255,255,.85)}.ccg small{font:600 .62rem Archivo;letter-spacing:.28em;text-transform:uppercase;opacity:.6}</style>
+<div class="ph2"><div class="bg" style="background-image:url(img/trabalhos/cadu-fernandes.webp)"></div><div class="w rv ts" style="position:relative"><p class="lb" style="color:rgba(255,255,255,.75)">Contato</p><h1 class="t">Vamos criar algo <em>inesquecível?</em></h1><p style="max-width:600px;margin-top:24px;font-size:1.05rem;color:rgba(255,255,255,.82)">Seu evento, sua marca ou sua próxima grande ideia merece ser registrado de uma forma única.</p></div></div>
+<div class="w ccg">
+  <a href="#reservas" class="p"><small>Reservas</small><h2>Reserve sua data</h2><p>Escolha o serviço, consulte o calendário e envie os detalhes do seu projeto.</p></a>
+  <a href="https://wa.me/5535998917980?text=Ol%C3%A1%2C%20Freitas%20Maker!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener"><small>WhatsApp</small><h2>(35) 9 9891-7980</h2><p>Fale direto com o Luan para tirar dúvidas e conversar sobre o seu projeto.</p></a>
+  <a href="https://www.instagram.com/freiitasmaker/" target="_blank" rel="noopener"><small>Instagram</small><h2>@freiitasmaker</h2><p>Acompanhe as produções mais recentes, Reels e bastidores.</p></a>
+</div>
+</section>
+
+<!-- ═════════ ÁREA DO CLIENTE ═════════ -->
+
+
+<!-- ═════════ PAINEL ═════════ -->
+
+</main>
+
+<template id="tpl-final"><div class="final"><div class="w rv"><p class="lb">Contato</p>
+<h2 class="t" style="margin:24px auto 0;max-width:1000px;font-size:clamp(2.2rem,9vw,5.6rem)">Vamos criar algo <em>inesquecível?</em></h2>
+<p class="muted" style="max-width:560px;margin:26px auto 0;font-size:1.05rem">Seu evento, sua marca ou sua próxima grande ideia merece ser registrado de uma forma única.</p>
+<div class="cta"><a href="#reservas" class="btn b1">Reserve sua data →</a><a href="https://wa.me/5535998917980?text=Ol%C3%A1%2C%20Freitas%20Maker!%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" class="btn b2">Fale pelo WhatsApp</a><a href="https://www.instagram.com/freiitasmaker/" target="_blank" rel="noopener" class="btn b2">Siga no Instagram</a></div></div></div></template>
+
+<style>
+footer{background:var(--i9);border-top:1px solid rgba(255,255,255,.05);padding-bottom:var(--sb)}.fg2{display:grid;gap:44px;padding-block:64px}@media(min-width:768px){.fg2{grid-template-columns:1.4fr 1fr 1fr}}
+footer ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px;font-size:.9rem;color:rgba(255,255,255,.7)}footer .lb:before{display:none}
+.fb{border-top:1px solid rgba(255,255,255,.05);font-size:.75rem;color:rgba(255,255,255,.35)}.fb .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-block:22px}
+.wf{position:fixed;right:16px;bottom:calc(20px + var(--sb));z-index:50;width:56px;height:56px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 40px -8px rgba(37,211,102,.6)}.wf svg{width:28px;height:28px}
+body.rsv .wf{bottom:calc(100px + var(--sb))}body.adm .wf{display:none}@media(min-width:640px){body.rsv .wf{bottom:24px}}
+.lbx2{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.95);display:none;flex-direction:column}.lbx2.on{display:flex}.lbx2 .tp{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(12px + var(--st)) 16px 12px}.lbx2 .tp button{width:44px;height:44px;background:var(--bone);color:var(--ink);font-size:1.3rem}.lbx2 .bd{flex:1;display:flex;align-items:center;justify-content:center;padding:0 12px 24px;min-height:0}.lbx2 img{max-height:100%;object-fit:contain}
+</style>
+<footer id="ft"><div class="w fg2">
+  <div><img src="img/logo.png" alt="Freitas Maker" style="height:48px;width:auto"><p class="muted" style="max-width:340px;font-size:.9rem;margin-top:22px">Produção audiovisual com linguagem cinematográfica para shows, eventos, casamentos, marcas e redes sociais.</p></div>
+  <div><p class="lb">Navegação</p><ul><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#portfolio">Portfólio</a></li><li><a href="#loja">Loja Freitas Maker</a></li><li><a href="#sobre">Sobre mim</a></li><li><a href="#reservas">Reservas</a></li><li><a href="#contato">Contato</a></li></ul></div>
+  <div><p class="lb">Contato</p><ul><li><a href="https://wa.me/5535998917980" target="_blank" rel="noopener">WhatsApp (35) 9 9891-7980</a></li><li><a href="https://www.instagram.com/freiitasmaker/" target="_blank" rel="noopener">@freiitasmaker</a></li></ul></div>
+</div><div class="fb"><div class="w"><span>© 2026 Freitas Maker. Todos os direitos reservados.</span><span>Fundada por Luan Freitas</span></div></div></footer>
+<a class="wf" href="https://wa.me/5535998917980?text=Ol%C3%A1%2C%20Freitas%20Maker!%20Vim%20pelo%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Fale pelo WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.39 9.39 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.44-9.43a9.43 9.43 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43zm8.03-17.46A11.3 11.3 0 0 0 12.05.7C5.79.7.7 5.79.7 12.05c0 2 .52 3.95 1.51 5.67L.6 23.6l6.02-1.58a11.33 11.33 0 0 0 5.42 1.38c6.26 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02z"/></svg></a>
+<div class="lbx2" id="lbx" role="dialog" aria-modal="true"><div class="tp"><b id="lbt" style="font:800 .9rem Archivo;text-transform:uppercase"></b><button id="lbc" aria-label="Fechar">×</button></div><div class="bd" id="lbb"></div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const WA='5535998917980';
+const wa=(n,m)=>`https://wa.me/${String(n).replace(/\D/g,'')}${m?'?text='+encodeURIComponent(m):''}`;
+const SV=[
+ ['shows-e-eventos','01','Cobertura de Shows e Eventos','Shows, festivais e eventos registrados com energia e emoção, do palco aos bastidores.','img/luan-show-noite.webp'],
+ ['casamentos','02','Cobertura de Casamentos','O seu grande dia contado como um filme, para reviver cada momento.','img/trabalhos/casamento-2.webp'],
+ ['producao-de-videos','03','Produção de Vídeos','Vídeos sob medida, da ideia à edição final, prontos para publicar.','img/luan-gravando-mobile.webp'],
+ ['videos-publicitarios','04','Vídeos Publicitários','Peças que valorizam a sua marca, o seu produto e vendem mais.','img/luan-bastidores-palco.webp'],
+ ['conteudo-para-empresas','05','Conteúdo para Empresas','Conteúdo constante para redes sociais e comunicação da sua empresa.','img/trabalhos/premio-acaitp.webp'],
+ ['producao-audiovisual','06','Produção Audiovisual','Projetos completos de vídeo com linguagem cinematográfica.','img/trabalhos/cadu-fernandes.webp'],
+].map(([slug,n,t,d,img])=>({slug,n,t,d,img}));
+const OUTROS={slug:'outros',n:'07',t:'Outros Projetos Audiovisuais',d:'Tem uma ideia diferente? Conte o seu projeto e vamos encontrar o melhor formato juntos.',img:''};
+const ALL=()=>[...SV,OUTROS];
+/* Opções de "Reserve sua data": somente estas quatro, nesta ordem, com os nomes definidos por Luan */
+const RES=()=>[['shows-e-eventos','01','Cobertura de shows'],['casamentos','02','Pacote de casamentos'],['producao-de-videos','03','Vídeos para redes sociais'],['outros','04','Outros projetos audiovisuais']].flatMap(([sl,n,t])=>{const x=ALL().find(y=>y.slug===sl);return x?[{...x,n,t}]:[]});
+const CATS=[['shows','Shows e Artistas'],['casamentos','Casamentos'],['eventos','Eventos'],['produtos','Produtos e Serviços'],['mobile','Audiovisual Mobile'],['corporativo','Corporativo']];
+const FOTOS=[
+ {t:'João Bosco & Vinícius',d:'Nos bastidores com a dupla.',img:'img/trabalhos/joao-bosco-vinicius.webp',g:'artistas',cat:'shows'},
+ {t:'César Menotti & Fabiano',d:'Nos bastidores com a dupla.',img:'img/trabalhos/cesar-menotti-fabiano.webp',g:'artistas',cat:'shows'},
+ {t:'Fernando & Sorocaba',d:'Com Fernando, da dupla Fernando & Sorocaba.',img:'img/trabalhos/fernando-sorocaba.webp',g:'artistas',cat:'shows'},
+ {t:'Breno & Matheus',d:'Com Matheus Ben, da dupla Breno & Matheus.',img:'img/trabalhos/matheus-ben.webp',g:'artistas',cat:'shows'},
+ {t:'Hugo & Léo',d:'Nos bastidores com a dupla Hugo & Léo.',img:'img/trabalhos/hugo-leo.webp',g:'artistas',cat:'shows'},
+ {t:'Hugo & Guilherme',d:'Com Hugo, da dupla Hugo & Guilherme.',img:'img/trabalhos/hugo-guilherme.webp',g:'artistas',cat:'shows'},
+ {t:'Bruno Cabral',d:'Com o cantor Bruno Cabral, na produção do show.',img:'img/trabalhos/bruno-cabral.webp',g:'artistas',cat:'shows'},
+ {t:'Gleiber Ribeiro',d:'Nos bastidores com Gleiber Ribeiro.',img:'img/trabalhos/gleiber-ribeiro.webp',g:'artistas',cat:'shows'},
+ {t:'Ao vivo no palco',d:'Registro ao vivo, no meio da energia do show.',img:'img/luan-show-noite.webp',g:'festivais',cat:'shows',b:1},
+ {t:'Festival lotado',d:'Com Cadu Fernandes, fotógrafo de Jorge & Mateus.',img:'img/trabalhos/cadu-fernandes.webp',g:'festivais',cat:'eventos',b:1},
+ {t:'Cobertura de evento',d:'Integrado à equipe de produção do evento.',img:'img/luan-gravando-mobile.webp',g:'festivais',cat:'eventos',b:1},
+ {t:'Casamento de Gisele e Wamberto',d:'O grande dia registrado ao lado dos noivos.',img:'img/trabalhos/casamento-1.webp',g:'casamentos',cat:'casamentos'},
+ {t:'Casamento de Carol e Evandro',d:'Mais um casal que confiou sua história à Freitas Maker.',img:'img/trabalhos/casamento-2.webp',g:'casamentos',cat:'casamentos'},
+ {t:'Casamento de Damis e Welington',d:'Cerimônia registrada do início ao fim.',img:'img/trabalhos/casamento-3.webp',g:'casamentos',cat:'casamentos'},
+  {t:'TV Alterosa',d:'Com Ademir Santos, da TV Alterosa.',img:'img/trabalhos/ademir-santos.webp',g:'especiais',cat:'eventos'},
+ {t:'Pronto para gravar',d:'Atento a cada momento que merece ser registrado.',img:'img/luan-bastidores-palco.webp',g:'especiais',cat:'mobile',b:1},
+ {t:'Credencial de equipe',d:'Staff oficial nos eventos que registra.',img:'img/trabalhos/luan-ensaio-cracha.webp',g:'especiais',b:1},
+];
+const ARTISTAS=["Jorge & Mateus", "Os Menotti", "Bruno & Barreto", "Hugo & Guilherme", "Fernando & Sorocaba", "Eduardo Costa", "Daniel", "Jiraya Uai", "Open Farra", "Festa Peão Campos Gerais 2025", "João Bosco & Vinícius", "César Menotti & Fabiano", "Hugo & Léo", "Breno & Matheus", "Bruno Cabral", "Gleiber Ribeiro", "Matheus Becati", "Brunex", "Bebendo e Valendo", "Becati Sem Limites", "Lucas Belinelli", "Grupo Griff", "Grupo Zero35", "Tom e Banda", "Bruninho Alves", "Batucada Maluca", "Athos Franklin", "Lidy & Wallace", "Débora Carvalho", "Zulubaba", "Matheus Machado"];
+const GRUPOS=[['artistas','Artistas e shows'],['festivais','Festivais e grandes eventos'],['casamentos','Casamentos'],['corporativos','Corporativos'],['especiais','Produções especiais']];
+const ETAPAS=[['recebido','Pedido recebido'],['pagamento_confirmado','Pagamento confirmado'],['em_producao','Em produção'],['finalizado','Produto finalizado'],['pronto_retirada','Pronto para retirada'],['enviado','Enviado'],['entregue','Entregue']];
+const NE=Object.fromEntries([...ETAPAS,['cancelado','Cancelado']]);
+const STC={pendente:'Aguardando análise',em_analise:'Em análise',necessita_contato:'Necessita de contato',confirmada:'Aprovado',recusada:'Recusado',concluida:'Concluído'};
+const ABERTOS=['pendente','em_analise','necessita_contato'];const aberto=s=>ABERTOS.includes(s);
+const PERIODOS=[['manha','Manhã'],['tarde','Tarde'],['noite','Noite'],['dia_inteiro','Dia inteiro'],['horario','Horário específico'],['a_combinar','A combinar']];const NPER=Object.fromEntries(PERIODOS);
+const TIPOS0=['Cobertura de eventos','Casamentos','Aniversários e festas','Vídeos institucionais','Produção de conteúdo para redes sociais','Captação de vídeos','Edição de vídeos','Outros serviços'];
+const ORIG={site:'Formulário do site',area_cliente:'Área do cliente',painel:'Registrada no painel'};
+const EXPL={pendente:'Recebemos sua solicitação. A data ainda não está reservada: ela será analisada pela Freitas Maker.',em_analise:'A Freitas Maker está analisando a sua solicitação. A data ainda não está reservada.',necessita_contato:'A Freitas Maker precisa falar com você antes de decidir. Veja a mensagem abaixo ou chame no WhatsApp.',confirmada:'Data aprovada e reservada para você.',recusada:'Infelizmente não será possível atender esta data. Fale com a Freitas Maker para combinar outra.',concluida:'Serviço realizado. Obrigado pela confiança!'};
+const STA={pendente:'Aguardando análise',em_analise:'Em análise',necessita_contato:'Necessita de contato',confirmada:'Aprovada',recusada:'Recusada',concluida:'Concluída'};
+const STO={novo:'Novo',em_contato:'Em contato',convertido:'Virou pedido',arquivado:'Arquivado'};
+const ENT={retirada:'Retirada',envio:'Envio',a_definir:'A combinar'};
+const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const HOJE=iso(new Date());
+const ext=s=>{const[a,m,d]=s.split('-').map(Number);return `${d} de ${MES[m-1]} de ${a}`};
+const curta=s=>s.split('-').reverse().join('/');
+const fone=t=>{const d=String(t||'').replace(/\D/g,'');return d.length===11?`(${d.slice(0,2)}) ${d[2]} ${d.slice(3,7)}-${d.slice(7)}`:t||''};
+const moeda=v=>v==null||v===''?null:Number(v).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const agora=()=>new Date().toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+const uid=()=>Math.random().toString(36).slice(2,10);
+const mask=v=>{let d=v.replace(/\D/g,'').slice(0,11);return d.length>10?`(${d.slice(0,2)}) ${d[2]} ${d.slice(3,7)}-${d.slice(7)}`:d.length>6?`(${d.slice(0,2)}) ${d.slice(2,6)}-${d.slice(6)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d};
+
+const PRODS0=[
+ {id:'p1',slug:'bone-freitas-maker',nome:'Boné Freitas Maker',resumo:'O boné oficial da marca.',desc:'Boné com a identidade visual oficial da Freitas Maker.',pers:'Modelo oficial com a logo Freitas Maker.',preco:null,modo:'orcamento',botao:'Quero o meu',img:'img/produtos/bone-sim-preto.webp',imgs:['img/produtos/bone-sim-preto.webp','img/produtos/bone-sim-vermelho.webp','img/produtos/bone-sim-verde.webp','img/produtos/bone-sim-cinza.webp','img/produtos/bone-real-marinho.webp','img/produtos/bone-real-preto.webp','img/produtos/bone-personalizado.webp'],ativo:true},
+ {id:'p2',slug:'bone-personalizado',nome:'Crie seu boné personalizado',resumo:'Seu boné com a sua logo e a sua identidade visual.',desc:'Para empresas, artistas, produtores de eventos, equipes, marcas e profissionais. Você envia a sua logo e nós transformamos em um boné com a cara da sua marca.',pers:'Envie a sua logo e as cores da sua marca. A quantidade e os detalhes são combinados no orçamento.',preco:null,modo:'orcamento',botao:'Personalize seu boné',img:'img/produtos/bone-sim-personalizado-preto.webp',imgs:['img/produtos/bone-sim-personalizado-preto.webp','img/produtos/bone-sim-personalizado-vermelho.webp','img/produtos/bone-sim-personalizado-marinho.webp','img/produtos/bone-personalizado-branco.webp'],ativo:true},
+ {id:'p3',slug:'cracha-nfc',nome:'Crachá personalizado com cordão e NFC',resumo:'Identificação profissional moderna, com chip de aproximação.',desc:'Crachá personalizado + cordão personalizado + chip NFC de aproximação. Uma solução moderna para identificação profissional, empresas, eventos e networking: com um toque no celular, a pessoa acessa o seu contato, site ou redes sociais.',pers:'Arte do crachá e do cordão com a sua identidade visual. O conteúdo do chip NFC é definido com você.',preco:null,modo:'orcamento',botao:'Solicitar meu crachá',img:'img/produtos/cracha-frente.webp',imgs:['img/produtos/cracha-frente.webp','img/produtos/cracha-verso.webp','img/produtos/cracha-real.webp','img/trabalhos/luan-ensaio-cracha.webp','img/produtos/cracha-nfc.webp'],ativo:true},
+];
+let S={reservas:[],bloqueios:{},comps:[],tipos:TIPOS0,midias:[],clientes:[],produtos:PRODS0,orcamentos:[],pedidos:[],seq:1001,sessao:null,admin:false};
+
+S.comps=S.comps||[];S.tipos=S.tipos&&S.tipos.length?S.tipos:TIPOS0;S.clientes.forEach(c=>{if(c.ativo===undefined)c.ativo=true});
+const salvar=()=>{};
+const cli=id=>S.clientes.find(c=>c.id===id);
+const eu=()=>S.sessao?cli(S.sessao):null;
+
+/* ── rotas ── */
+const PAGS=['inicio','servicos','portfolio','loja','sobre','reservas','contato','produto'];
+const NAV=[['inicio','Início'],['servicos','Serviços'],['portfolio','Portfólio'],['loja','Loja Freitas Maker'],['sobre','Sobre mim'],['reservas','Reservas'],['contato','Contato']];
+$('#navd').innerHTML=NAV.map(([k,n])=>`<a href="#${k}">${n}</a>`).join('');
+$('#mmn').innerHTML=NAV.map(([k,n],i)=>`<a class="it" href="#${k}"><b>0${i+1}</b><span class="t">${n}</span></a>`).join('');
+document.querySelectorAll('.final-slot').forEach(s=>s.replaceWith($('#tpl-final').content.cloneNode(true)));
+let produtoAtual=null;
+function rota(){
+  let h=location.hash.slice(1),p=h;
+  if(h.startsWith('produto-')){p='produto';produtoAtual=h.slice(8)}
+  if(!PAGS.includes(p))p='inicio';
+  PAGS.forEach(x=>$('#p-'+x).classList.toggle('on',x===p));
+  document.querySelectorAll('nav.dk a').forEach(a=>a.classList.toggle('on',a.hash==='#'+p||(p==='produto'&&a.hash==='#loja')));
+  
+  document.body.classList.toggle('rsv',p==='reservas');document.body.classList.toggle('adm',p==='painel');
+  $('#ft').style.display=$('#hdr').style.display=p==='painel'?'none':'';
+  document.body.classList.remove('mo');
+  const volta=navegou();
+  ({reservas:wz,painel:painel,portfolio:port,loja:loja,produto:produto,conta:conta,inicio:vitrine})[p]?.();
+  obs();enquadrarTudo();
+  const y=volta?(POS[IDX]||0):0;scrollTo({top:y,behavior:'instant'});
+  if(volta)requestAnimationFrame(()=>setTimeout(()=>scrollTo({top:y,behavior:'instant'}),60));
+}
+
+/* ═══ voltar: histórico de navegação dentro do site (só nesta aba) ═══ */
+const atualHash=()=>location.hash||'#inicio';
+// cada passo do histórico recebe um número (history.state): voltar/avançar do navegador
+// mantém o número; um clique em link cria um passo novo. Assim não há confusão entre os dois.
+let IDX=null;const POS=(()=>{try{return JSON.parse(sessionStorage.getItem('fm-sim-pos')||'{}')}catch(e){return{}}})();let posTimer=0;
+addEventListener('scroll',()=>{cancelAnimationFrame(posTimer);posTimer=requestAnimationFrame(()=>{if(IDX!=null){POS[IDX]=scrollY;try{sessionStorage.setItem('fm-sim-pos',JSON.stringify(POS))}catch(e){}}})},{passive:true});
+function navegou(){const st=history.state;let percorreu=false;
+  if(st&&typeof st.fmIdx==='number'){percorreu=IDX!=null&&st.fmIdx!==IDX;IDX=st.fmIdx}
+  else{IDX=IDX==null?0:IDX+1;try{history.replaceState({fmIdx:IDX},'')}catch(e){}}
+  return percorreu}
+const lerNav=()=>({length:(history.state&&history.state.fmIdx||0)+1});
+const voltarBtn=(destino='#inicio',rotulo='Voltar')=>`<button type="button" class="vlt" data-volta="${destino}" aria-label="${rotulo==='Voltar'?'Voltar para a página anterior':rotulo}"><i>←</i>${rotulo}</button>`;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-volta]');if(!b)return;e.preventDefault();
+  if(lerNav().length>1)history.back();else location.hash=b.dataset.volta});
+['servicos','portfolio','loja','contato'].forEach(id=>$('#p-'+id+' .ph2 .w').insertAdjacentHTML('afterbegin',voltarBtn()));
+$('#p-sobre .sb1>div').insertAdjacentHTML('afterbegin',voltarBtn());
+$('#p-reservas .rs').insertAdjacentHTML('afterbegin',voltarBtn());
+
+$('#nart').textContent=ARTISTAS.length;
+
+/* ═══ enquadramento: o rosto fica centralizado e inteiro em qualquer quadro ═══ */
+const FOCO={"img/bastidores-show-artista.webp": [45, 36, 1], "img/luan-bastidores-palco.webp": [47, 21, 1], "img/luan-gravando-mobile.webp": [48, 19, 1], "img/luan-retrato-bone.webp": [52, 21, 1], "img/luan-retrato.webp": [52, 21, 1], "img/luan-show-noite.webp": [30, 27, 1], "img/produtos/bone-personalizado-branco.webp": [50, 50, 1], "img/produtos/bone-personalizado.webp": [53, 28, 1], "img/produtos/bone-real-marinho.webp": [50, 50, 1], "img/produtos/bone-real-preto.webp": [50, 50, 1], "img/produtos/bone-sim-cinza.webp": [50, 50, 1], "img/produtos/bone-sim-personalizado-marinho.webp": [50, 50, 1], "img/produtos/bone-sim-personalizado-preto.webp": [50, 50, 1], "img/produtos/bone-sim-personalizado-vermelho.webp": [50, 50, 1], "img/produtos/bone-sim-preto.webp": [50, 50, 1], "img/produtos/bone-sim-verde.webp": [50, 50, 1], "img/produtos/bone-sim-vermelho.webp": [50, 50, 1], "img/produtos/cracha-frente.webp": [50, 50, 1], "img/produtos/cracha-nfc.webp": [50, 50, 1], "img/produtos/cracha-real.webp": [50, 50, 1], "img/produtos/cracha-verso.webp": [50, 50, 1], "img/trabalhos/ademir-santos.webp": [47, 32, 1], "img/trabalhos/bruno-cabral.webp": [46, 23, 1], "img/trabalhos/cadu-fernandes.webp": [38, 50, 1], "img/trabalhos/casamento-1.webp": [54, 35, 1], "img/trabalhos/casamento-2.webp": [51, 33, 1], "img/trabalhos/casamento-3.webp": [47, 29, 1], "img/trabalhos/cesar-menotti-fabiano.webp": [51, 22, 1], "img/trabalhos/fernando-sorocaba.webp": [50, 31, 1], "img/trabalhos/gleiber-ribeiro.webp": [49, 36, 1], "img/trabalhos/hugo-guilherme.webp": [50, 46, 1], "img/trabalhos/hugo-leo.webp": [38, 27, 1], "img/trabalhos/joao-bosco-vinicius.webp": [44, 31, 1], "img/trabalhos/luan-ensaio-cracha.webp": [54, 25, 1], "img/trabalhos/luan-ensaio-largo.webp": [54, 39, 1], "img/trabalhos/luan-ensaio.webp": [65, 37, 1], "img/trabalhos/luan-marca.webp": [54, 18, 1], "img/trabalhos/matheus-ben.webp": [45, 27, 1], "img/trabalhos/premio-acaitp.webp": [46, 36, 1]};
+const chave=u=>(u||'').replace(/^url\(["']?|["']?\)$/g,'').replace(/^\.?\//,'').split('?')[0];
+const focoDe=k=>{const e=(S.enq||{})[k];if(e)return[e.x,e.y,e.zoom];return FOCO[k]||[50,40,1]};
+const TAM={};
+function tamanho(k,cb){if(TAM[k])return cb(TAM[k]);const im=new Image();im.onload=()=>{TAM[k]=[im.naturalWidth,im.naturalHeight];cb(TAM[k])};im.src=k}
+function enquadrar(el){const k=chave(el.style.backgroundImage);if(!k||/logo|perfil/.test(k))return;
+  const bw=el.clientWidth,bh=el.clientHeight;if(!bw||!bh)return;
+  tamanho(k,([iw,ih])=>{const f=el.dataset.fx!=null?[+el.dataset.fx,+el.dataset.fy,+el.dataset.fz]:focoDe(k);
+    const sc=Math.max(bw/iw,bh/ih)*f[2],W=iw*sc,H=ih*sc;
+    const L=Math.min(0,Math.max(bw-W,bw/2-f[0]/100*W)),T=Math.min(0,Math.max(bh-H,bh/2-f[1]/100*H));
+    el.style.backgroundSize=`${W.toFixed(1)}px ${H.toFixed(1)}px`;el.style.backgroundPosition=`${L.toFixed(1)}px ${T.toFixed(1)}px`;el.style.backgroundRepeat='no-repeat'})}
+const vistos=new WeakSet();const ro=new ResizeObserver(es=>es.forEach(e=>enquadrar(e.target)));
+function enquadrarTudo(raiz=document){raiz.querySelectorAll('[style*="background-image"]').forEach(el=>{if(!vistos.has(el)){vistos.add(el);ro.observe(el)}enquadrar(el)})}
+new MutationObserver(ms=>{for(const m of ms)m.addedNodes.forEach(n=>{if(n.nodeType===1){if(n.style&&n.style.backgroundImage)enquadrarTudo(n.parentElement||document);else enquadrarTudo(n)}})}).observe(document.body,{childList:true,subtree:true});
+enquadrarTudo();
+
+
+addEventListener('hashchange',rota);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'-40px'});
+function obs(){document.querySelectorAll('.rv:not(.on)').forEach(el=>io.observe(el))}
+addEventListener('scroll',()=>$('#hdr').classList.toggle('s',scrollY>24),{passive:true});
+$('#hb').onclick=()=>{document.body.classList.toggle('mo');$('#hb').setAttribute('aria-label',document.body.classList.contains('mo')?'Fechar menu':'Abrir menu')};
+
+/* hero */
+const HI=['img/luan-show-noite.webp','img/trabalhos/cadu-fernandes.webp','img/trabalhos/joao-bosco-vinicius.webp','img/trabalhos/casamento-1.webp','img/luan-gravando-mobile.webp'];
+$('#slides').innerHTML=HI.map((u,i)=>`<div class="sl${i?'':' on'}" style="background-image:url(${u})"></div>`).join('');
+let hi=0;setInterval(()=>{const s=document.querySelectorAll('.sl');s[hi].classList.remove('on');hi=(hi+1)%s.length;s[hi].classList.add('on')},5200);
+function titulo(txt){const w=txt.replace(/\.$/,'').split(' ');const u=w.pop();$('#h1').innerHTML=w.map((x,i)=>`<span><b style="font-weight:inherit;animation-delay:${.9+i*.07}s">${esc(x)}&nbsp;</b></span>`).join('')+`<span><em style="animation-delay:${.9+w.length*.07}s">${esc(u)}.</em></span>`}
+titulo(S.heroTitulo||'Imagens que fazem viver a emoção do seu evento.');if(S.heroSub)$('#hsub').textContent=S.heroSub;
+const t0=performance.now();(function tc(){const t=performance.now()-t0,s=Math.floor(t/1000),p=n=>String(n).padStart(2,'0');$('#tc').textContent=`${p(Math.floor(s/3600))}:${p(Math.floor(s/60)%60)}:${p(s%60)}:${p(Math.floor(t%1000/41.67))}`;requestAnimationFrame(tc)})();
+$('#mq').innerHTML=[...RES(),...RES()].map(s=>`<span class="t">${s.t}</span>`).join('');
+
+/* serviços */
+
+/* ═══ ícones dos serviços (os mesmos do site real) ═══ */
+const ICS={"microfone": "<rect x=\"9\" y=\"2.5\" width=\"6\" height=\"11\" rx=\"3\" /> <path d=\"M5.5 10.5a6.5 6.5 0 0 0 13 0M12 17v4M8.5 21h7\" />", "aliancas": "<circle cx=\"8.2\" cy=\"14.8\" r=\"5.7\" /> <circle cx=\"15.8\" cy=\"14.8\" r=\"5.7\" /> <path d=\"M8.2 9.1 6.4 6.6 8.2 4.3 10 6.6z\" />", "camera": "<rect x=\"2.5\" y=\"7\" width=\"13\" height=\"10\" rx=\"1.5\" /> <path d=\"m15.5 10.5 6-3.5v10l-6-3.5\" /> <circle cx=\"6\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\" />", "megafone": "<path d=\"M3 10v4h3l9 4.5v-13L6 10H3zM6 14l1.6 5.5h2.6L9 15M18.5 9a4 4 0 0 1 0 6M20.5 6.5a7.5 7.5 0 0 1 0 11\" />", "predio": "<path d=\"M4 21V5.5L12 3v18M12 21V9.5l8 2.5v9M2.5 21h19M7 8h2M7 11.5h2M7 15h2M15 14.5h2M15 17.5h2\" />", "claquete": "<path d=\"M3 10h18v10H3z\" /> <path d=\"m3 10-.7-3.6 16.8-3.3.7 3.6L3 10zM7.6 5.3l2.6 3.3M12.8 4.3l2.6 3.3\" />", "bolo": "<path d=\"M4 21h16M5.5 21v-8h13v8M5.5 16.5c2.2 1.4 4-1.4 6.5 0s4.3 1.4 6.5 0M9 13v-3M12 13v-3M15 13v-3\" /> <path d=\"M9 7.6c-.8-.7 0-1.6 0-2.6.8.9 1 1.9 0 2.6zM12 7.6c-.8-.7 0-1.6 0-2.6.8.9 1 1.9 0 2.6zM15 7.6c-.8-.7 0-1.6 0-2.6.8.9 1 1.9 0 2.6z\" />", "celular": "<rect x=\"6.5\" y=\"2\" width=\"11\" height=\"20\" rx=\"2\" /> <path d=\"M10.5 18.5h3M12 13.6l-2.1-2a1.35 1.35 0 0 1 2.1-1.7 1.35 1.35 0 0 1 2.1 1.7z\" />", "edicao": "<circle cx=\"6\" cy=\"6.5\" r=\"2.8\" /> <circle cx=\"6\" cy=\"17.5\" r=\"2.8\" /> <path d=\"M8.3 8 20 18.5M8.3 16 20 5.5M14 12h.01\" />", "foto": "<path d=\"M3 8h4l2-3h6l2 3h4v12H3z\" /> <circle cx=\"12\" cy=\"13.5\" r=\"3.6\" />", "palco": "<path d=\"M3.5 20.5 8.3 9.2l6.5 6.5-11.3 4.8zM6.2 14.2l3.6 3.6M11.5 8c.4-1.8 2-2.5 3.4-1.6M16 12.5c1.6-.6 3.2-.1 3.9 1.2M14.2 3.2l.5 1.8M20.8 8.2l-1.8.5M19.6 3.6l-1.2 1.2M10 4.5h.01M21 17h.01\" />", "outros": "<path d=\"M12 3.5 13.9 10l6.6 2-6.6 2L12 20.5 10.1 14 3.5 12l6.6-2L12 3.5zM19 3.5v3M17.5 5h3\" />"};
+function chaveIcone(t){t=t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ if(/casament|noiv/.test(t))return'aliancas';if(/anivers|festa|infantil|debutante/.test(t))return'bolo';if(/rede|social|instagram|reels|conteudo/.test(t))return'celular';if(/edic|montag/.test(t))return'edicao';
+ if(/publicit|propaganda|comercia|anuncio/.test(t))return'megafone';if(/institucion|empresa|corporativ/.test(t))return'predio';if(/audiovisual|clipe|filme/.test(t))return'claquete';if(/ensaio|foto/.test(t))return'foto';
+ if(/show|musica|cantor|banda/.test(t))return'microfone';if(/evento|cobertura|festival/.test(t))return'palco';if(/video|captac|filmag|grava/.test(t))return'camera';return'outros'}
+const icone=(t,tr=1.5)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${tr}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICS[chaveIcone(t)]}</svg>`;
+const thumb=(s,cls='th')=>`<span class="${cls} ty ic">${icone(s.slug+' '+s.t)}</span>`;
+$('#svl').innerHTML=RES().map(s=>`<li class="rv"><a href="#reservas" data-svc="${s.slug}"><span class="n">${s.n}</span>${thumb(s)}<span><h3>${s.t}</h3><p>${s.d}</p></span><span class="ar">→</span></a></li>`).join('');
+$('#scg').innerHTML=RES().map(s=>`<article class="sco rv"><div class="im fr ty ic"><b>${s.n}</b>${icone(s.slug+' '+s.t,1.1)}<span class="t ts">${s.n}</span></div><div class="bd"><h2>${s.t}</h2><p>${s.d}</p><a href="#reservas" data-svc="${s.slug}" class="btn b1" style="align-self:flex-start;margin-top:12px">Quero contratar →</a></div></article>`).join('');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-svc]');if(a){const ok=RES().some(x=>x.slug===a.dataset.svc);R={...R0(),svc:ok?a.dataset.svc:'',etapa:ok?1:0}}});
+
+/* carrosséis */
+const card=(m,i,src)=>`<button class="cd fr" style="background-image:url(${m.img||''})" data-lb="${src}:${i}"><div class="cx ts">${m.cat?`<small>${CATS.find(c=>c[0]===m.cat)?.[1]||''}</small>`:''}<h4>${esc(m.t)}</h4>${m.d?`<p>${esc(m.d)}</p>`:''}</div></button>`;
+let gx='artistas';
+function xp(){$('#xtabs').innerHTML=GRUPOS.map(([id,n])=>`<button class="${id===gx?'on':''}" data-g="${id}">${n}</button>`).join('');$('#xsc').innerHTML=FOTOS.map((f,i)=>f.g===gx?card(f,i,'f'):'').join('')}
+xp();$('#xtabs').onclick=e=>{const b=e.target.closest('[data-g]');if(b){gx=b.dataset.g;xp()}};
+$('#bsc').innerHTML=FOTOS.map((f,i)=>f.b?card(f,i,'f'):'').join('');
+$('#art').innerHTML=ARTISTAS.map((a,i)=>`<span>${esc(a)}${i<ARTISTAS.length-1?'<i>/</i>':''}</span> `).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-sc]');if(b){const s=document.getElementById(b.dataset.sc);s.scrollBy({left:+b.dataset.d*s.clientWidth*.8,behavior:'smooth'})}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lb]');if(!b)return;const[src,i]=b.dataset.lb.split(':');const m=src==='f'?FOTOS[i]:src==='pf'?FOTOS.filter(f=>f.cat)[i]:S.midias[i];$('#lbt').textContent=m.t;$('#lbb').innerHTML=(m.img?`<img src="${m.img}" alt="${esc(m.t)}">`:'');$('#lbx').classList.add('on')});
+$('#lbc').onclick=()=>$('#lbx').classList.remove('on');addEventListener('keydown',e=>{if(e.key==='Escape')$('#lbx').classList.remove('on')});
+let pf='todos';
+function port(){const l=S.midias.length?S.midias:FOTOS.filter(f=>f.cat),cs=CATS.filter(c=>l.some(m=>m.cat===c[0]));
+ $('#pch').innerHTML=l.length?[['todos','Todos'],...cs].map(([id,n])=>`<button class="${id===pf?'on':''}" data-pf="${id}">${n}</button>`).join(''):'';
+ const v=l.map((m,i)=>[m,i]).filter(([m])=>pf==='todos'||m.cat===pf);
+ $('#pgr').innerHTML=l.length?`<div class="pgr">${v.map(([m,i])=>card(m,i,S.midias.length?'m':'pf')).join('')}</div>`:`<div class="vz"><p class="t" style="font-size:1.7rem">Novas fotos em breve</p><p class="muted" style="max-width:460px;margin:16px auto 0;font-size:.9rem">Aqui entram as fotografias e os Reels reais da Freitas Maker, cadastrados pelo painel. Enquanto isso, acompanhe no Instagram.</p><a href="https://www.instagram.com/freiitasmaker/" target="_blank" rel="noopener" class="btn b1" style="margin-top:24px">Ver no Instagram</a></div>`}
+/* ── PORTFÓLIO: carrossel de projetos (GIFs originais enviados por Luan) ── */
+const PROJ=[['Jorge & Mateus','','jorge-e-mateus','https://www.instagram.com/reel/DOjybj9jjX5/?hvrq=ZWZqYjhja3RscGMw'],
+ ['Lucas Belinelli','','lucas-belinelli','https://www.instagram.com/reel/Dg5eP3pgfem/?bqrl=MXEwcTNoM3BvYjlxdw=='],
+ ['Bruno & Barreto','','bruno-e-barreto','https://www.instagram.com/reel/DU3uGWUkfs_/?fqnt=NGYweGJpYWN6d3Jr'],
+ ['João Bosco & Vinícius','','joao-bosco-e-vinicius','https://www.instagram.com/reel/DXzwzQKgnW_/?dmpr=Mmg2N2IyYmg4czNq'],
+ ['Bruno Cabral','Formatura','bruno-cabral-formatura','https://www.instagram.com/reel/Dg0XsqGBlfr/?gwpx=bHp2Nng5b2Z2Y2tq'],
+ ['Bruno Cabral','Nosso Haras · 1º vídeo','bruno-cabral-nosso-haras-1','https://www.instagram.com/reel/DbCYBe-ukkB/?avpt=MTUyYWlsa241NjNtdw=='],
+ ['Bruno Cabral','Nosso Haras · 2º vídeo','bruno-cabral-nosso-haras-2','https://www.instagram.com/reel/DbeNmcSJCJ-/?dmpr=bTF5MTl3bm12OHN4']];
+/* fila de download dos GIFs: um por vez, na ordem do carrossel */
+const PJFILA=(function(){let ativos=0;const f=[];const prox=()=>{f.sort((a,b)=>a.o-b.o);while(ativos<1&&f.length){ativos++;const it=f.shift();let feito=0;it.ini(()=>{if(!feito){feito=1;ativos--;prox()}})}};return(o,ini)=>{f.push({o,ini});prox()}})();
+['#pjsc','#pjsc2'].forEach(function(id){const sc=$(id);if(!sc)return;
+ sc.innerHTML=PROJ.map(([n,d,f,l])=>`<div class="pjw"><a class="cd fr" href="${l}" target="_blank" rel="noopener noreferrer" aria-label="Assistir ${esc(n)}${d?' – '+esc(d):''} no Instagram"><img class="cp" data-capa="img/portfolio/capas/${f}.webp" alt="" aria-hidden="true" width="240" height="426" decoding="async"><img data-src="img/portfolio/${f}.gif" data-ordem="${PROJ.findIndex(x=>x[2]===f)}" alt="Prévia do vídeo de ${esc(n)}${d?' – '+esc(d):''}" width="240" height="426" decoding="async"><div class="cx ts"><h4>${esc(n)}</h4>${d?`<p>${esc(d)}</p>`:''}<span class="vv">Ver vídeo completo</span></div></a></div>`).join('');
+ const carregar=im=>{if(im.dataset.fila)return;im.dataset.fila=1;const c=im.previousElementSibling;if(c&&!c.src)c.src=c.dataset.capa;PJFILA(+im.dataset.ordem,fim=>fim())};
+ if(!('IntersectionObserver' in window)){sc.querySelectorAll('img[data-src]').forEach(carregar);return}
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){carregar(e.target);io.unobserve(e.target)}}),{root:sc,rootMargin:'0px 320px'});
+ const vis=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){vis.disconnect();sc.querySelectorAll('img[data-src]').forEach(i=>io.observe(i))}},{rootMargin:'300px 0px'});
+ vis.observe(sc)});
+$('#pch').onclick=e=>{const b=e.target.closest('[data-pf]');if(b){pf=b.dataset.pf;port()}};
+
+/* ── LOJINHA ── */
+const pcard=p=>`<a class="pc pk rv" href="#produto-${p.slug}"><div class="im" style="background-image:url(${p.img})"></div><div class="bd"><h3>${esc(p.nome)}</h3><p>${esc(p.resumo)}</p>${/bone-sim-|bone-personalizado-branco\.|cracha-(frente|verso)\./.test(p.img)?'<small class="il">Imagem ilustrativa</small>':''}<b class="pr">${p.preco!=null?moeda(p.preco):'Sob orçamento'}</b><span class="vr">${esc(p.botao)} →</span></div></a>`;
+function vitrine(){$('#vitrine').innerHTML=S.produtos.filter(p=>p.ativo).slice(0,3).map(pcard).join('');obs()}
+function loja(){$('#lojag').innerHTML=S.produtos.filter(p=>p.ativo).map(pcard).join('');obs()}
+let PF={};
+const ILU=/bone-sim-|bone-personalizado-branco\.|cracha-(frente|verso)\./;let gi=0,gslug='';
+function galeria(p){const l=p.imgs&&p.imgs.length?p.imgs:[p.img];if(gslug!==p.slug){gi=0;gslug=p.slug}if(gi>=l.length)gi=0;const u=l[gi];
+ return `<div class="fr" style="position:relative;aspect-ratio:4/5;background:var(--i8) center/cover;background-image:url(${u})" role="img" aria-label="${esc(p.nome)}"><span class="bdg">${ILU.test(u)?'Imagem ilustrativa':'Foto real'}</span></div>${l.length>1?`<p class="muted" style="font-size:.75rem;margin:12px 0 0">Imagens ilustrativas e fotos reais do produto. Toque para ver.</p><div class="gth">${l.map((x,i)=>`<button type="button" data-gi="${i}" class="${i===gi?'on':''}" style="background-image:url(${x})" aria-label="Foto ${i+1}"></button>`).join('')}</div>`:''}`}
+function produto(){const p=S.produtos.find(x=>x.slug===produtoAtual);if(!p){$('#pdw').innerHTML='<p>Produto não encontrado.</p>';return}
+ const compra=p.modo==='compra'&&p.preco!=null,c=eu();
+ if(!PF.slug||PF.slug!==p.slug)PF={slug:p.slug,qtd:1,pers:'',ent:'a_definir',nome:c?.nome||'',tel:c?fone(c.tel):'',email:c?.email||'',emp:'',q:'',det:'',err:'',feito:null};
+ let a='';
+ if(PF.feito){const ped=PF.feito.tipo==='pedido';a=`<div class="box" style="margin-top:28px;text-align:center"><div class="ok">✓</div><p class="t" style="font-size:1.5rem;margin-top:18px">${ped?'Pedido <em>registrado!</em>':'Falta só <em>um toque!</em>'}</p><p class="muted" style="font-size:.9rem">${ped?'O pagamento e a entrega são combinados com a Freitas Maker, e você acompanha cada etapa em Área do cliente → Meus produtos.':'Toque abaixo para enviar seu pedido de orçamento pelo WhatsApp. Isso ainda não é uma compra confirmada.'}</p><p style="font-family:monospace">${PF.feito.cod}</p><div style="display:grid;gap:10px;margin-top:18px"><a class="btn bw" target="_blank" rel="noopener" href="${wa(WA,ped?`Olá, Freitas Maker! Acabei de fazer o pedido ${PF.feito.cod} pelo site: ${PF.qtd}x ${p.nome}. Gostaria de combinar o pagamento e a entrega.`:[`Olá, Freitas Maker! Quero um orçamento pelo site (${PF.feito.cod}).`,``,`Produto: ${p.nome}`,`Nome: ${PF.nome}`,PF.emp?`Empresa/marca: ${PF.emp}`:null,PF.q?`Quantidade: ${PF.q}`:null,PF.arte?`Logo/arte: ${PF.arte}`:null,PF.det?`Detalhes: ${PF.det}`:null,``,`Posso enviar minha logo por aqui.`].filter(l=>l!==null).join('\n'))}">Enviar pelo WhatsApp</a></div></div>`}
+ else if(compra){a=`<div style="display:grid;gap:18px;margin-top:28px"><div style="display:flex;justify-content:space-between;align-items:flex-end"><label class="fl"><span>Quantidade</span><div class="qt"><button data-q="-1" aria-label="Diminuir">−</button><input class="in" id="qtd" inputmode="numeric" value="${PF.qtd}"><button data-q="1" aria-label="Aumentar">+</button></div></label><p style="margin:0;text-align:right"><small class="muted">Total</small><br><b style="font:700 1.3rem Archivo">${moeda(p.preco*PF.qtd)}</b></p></div>
+  <label class="fl"><span>Personalização / observações</span><textarea class="in" id="pers" rows="3" placeholder="Tamanho, cor, nome, detalhes...">${esc(PF.pers)}</textarea></label>
+  <div><span class="fl"><span>Entrega</span></span><div class="ent">${[['retirada','Retirar'],['envio','Receber'],['a_definir','A combinar']].map(([k,n])=>`<button data-ent="${k}" class="${PF.ent===k?'on':''}">${n}</button>`).join('')}</div></div>
+  ${PF.err?`<div class="al e">${PF.err}</div>`:''}
+  ${c?`<button class="btn b3" id="comprar">${esc(p.botao)} →</button>`:`<div class="box"><p class="muted" style="margin:0 0 12px;font-size:.9rem">Para comprar e acompanhar o pedido, entre na sua conta.</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><a class="btn b1" href="#conta" data-voltar="produto-${p.slug}">Entrar</a><a class="btn b2" href="#conta" data-voltar="produto-${p.slug}" data-criar="1">Criar conta</a></div></div>`}
+  <p class="muted" style="font-size:.75rem;margin:0">O pagamento e a entrega são combinados com a Freitas Maker após o registro do pedido.</p></div>`}
+ else{a=`<form id="orf" class="box" style="display:grid;gap:14px;margin-top:28px" novalidate><p class="t" style="font-size:1.1rem">${esc(p.botao)}</p><div class="g2c">
+  <label class="fl"><span>Nome *</span><input class="in" name="nome" value="${esc(PF.nome)}"></label><label class="fl"><span>WhatsApp *</span><input class="in" name="tel" type="tel" inputmode="tel" value="${esc(PF.tel)}" placeholder="(35) 9 9999-9999"></label>
+  <label class="fl"><span>E-mail</span><input class="in" name="email" type="email" value="${esc(PF.email)}"></label><label class="fl"><span>Empresa / marca</span><input class="in" name="emp" value="${esc(PF.emp)}"></label>
+  <label class="fl"><span>Quantidade aproximada</span><input class="in" name="q" inputmode="numeric" value="${esc(PF.q)}"></label><label class="fl"><span>Link da sua logo/arte</span><input class="in" name="arte" value="${esc(PF.arte||'')}" placeholder="Google Drive, Instagram..."></label>
+  <label class="fl c2"><span>Como você imagina?</span><textarea class="in" name="det" rows="3" placeholder="Cores, onde vai a logo, prazo desejado, evento...">${esc(PF.det)}</textarea></label></div>
+  ${PF.err?`<div class="al e">${PF.err}</div>`:''}<button class="btn b3">Solicitar orçamento →</button><p class="muted" style="font-size:.75rem;margin:0">Você também pode enviar a sua logo depois, pelo WhatsApp.</p></form>`}
+ $('#pdw').innerHTML=`<div>${voltarBtn('#loja','Voltar à Loja Freitas Maker')}${galeria(p)}</div>
+ <div><h1 class="t">${esc(p.nome)}</h1><p style="font:700 1.5rem Archivo;font-stretch:110%;margin:18px 0 0">${p.preco!=null?moeda(p.preco):'<span class="muted">Valor sob orçamento</span>'}</p><p class="muted" style="margin-top:20px;font-size:1.02rem">${esc(p.desc)}</p>${p.pers?`<div class="pers"><p class="lb" style="font-size:.58rem;color:var(--azul2)">Personalização</p><p style="margin:8px 0 0;font-size:.92rem;color:rgba(255,255,255,.78)">${esc(p.pers)}</p></div>`:''}${a}</div>`}
+$('#pdw').addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;if(t.dataset.gi){gi=+t.dataset.gi;const ps=$('#pers');if(ps)PF.pers=ps.value;return produto()}const p=S.produtos.find(x=>x.slug===produtoAtual);
+ if(t.dataset.q){PF.qtd=Math.max(1,Math.min(500,PF.qtd+ +t.dataset.q));PF.pers=$('#pers').value;produto()}
+ if(t.dataset.ent){PF.ent=t.dataset.ent;PF.pers=$('#pers').value;produto()}
+ if(t.dataset.voltar){sessionVoltar=t.dataset.voltar;CT.modo=t.dataset.criar?'criar':'entrar'}
+ if(t.id==='comprar'){PF.pers=$('#pers').value;const c=eu();const cod='PED-'+(S.seq++);const puladas=PF.ent==='retirada'?['enviado']:PF.ent==='envio'?['pronto_retirada']:[];
+  S.pedidos.unshift({id:uid(),codigo:cod,cliente:c.id,produto:p.id,nome:p.nome,img:p.img,qtd:PF.qtd,valor:+(p.preco*PF.qtd).toFixed(2),pers:PF.pers,obs:'',interna:'',ent:PF.ent,entInfo:'',prev:'',rast:'',link:'',origem:'site',etapa:'recebido',puladas,hist:[{e:'recebido',d:'Pedido registrado pelo site',q:agora()}],novo:true,criado:HOJE});
+  salvar();PF.feito={tipo:'pedido',cod};produto()}});
+$('#pdw').addEventListener('input',e=>{if(e.target.id==='qtd'){PF.qtd=Math.max(1,Math.min(500,+e.target.value.replace(/\D/g,'')||1))}if(e.target.name==='tel')e.target.value=mask(e.target.value)});
+$('#pdw').addEventListener('submit',e=>{e.preventDefault();const f=e.target,p=S.produtos.find(x=>x.slug===produtoAtual);['nome','tel','email','emp','q','det','arte'].forEach(k=>PF[k]=f.elements[k].value);
+ if(PF.nome.trim().length<3){PF.err='Informe seu nome completo.';return produto()}if(PF.tel.replace(/\D/g,'').length<10){PF.err='Informe um WhatsApp válido com DDD.';return produto()}
+ const cod='ORC-'+uid().slice(0,6).toUpperCase();S.orcamentos.unshift({id:uid(),cod,produto:p.id,produtoNome:p.nome,cliente:S.sessao,nome:PF.nome,tel:PF.tel.replace(/\D/g,''),email:PF.email,emp:PF.emp,q:PF.q,det:PF.det,arte:f.elements.arte.value,status:'novo',criado:agora()});
+ salvar();PF.err='';PF.feito={tipo:'orcamento',cod};produto()});
+let sessionVoltar=null;
+
+/* ── calendário ── */
+const confirmadas=d=>S.reservas.filter(r=>r.data===d&&r.status==='confirmada');
+function marcPublico(){const m={};S.reservas.forEach(r=>{if(r.status!=='confirmada')return;if(!r.hi)m[r.data]={x:1};else if(!m[r.data])m[r.data]={pa:1}});Object.keys(S.bloqueios).forEach(d=>m[d]={x:1});(S.comps||[]).forEach(c=>{if(c.bloq)m[c.data]={x:1}});
+ for(const d in m)if(m[d].pa)m[d].per=confirmadas(d).filter(r=>r.hi).map(r=>`${r.hi}–${r.hf}`).join(', ');return m}
+function cal(sel,marc,{publico,base}){const[a,m]=base.split('-').map(Number);const pri=new Date(a,m-1,1),tot=new Date(a,m,0).getDate();const volta=!publico||base>HOJE.slice(0,7);
+ let h=`<div class="cal" data-base="${base}"><div class="hd2"><button data-mv="-1" ${volta?'':'disabled'} aria-label="Mês anterior">←</button><span class="m">${MES[m-1]} <span style="opacity:.4">${a}</span></span><button data-mv="1" aria-label="Próximo mês">→</button></div><div class="gd">`;
+ h+=['dom','seg','ter','qua','qui','sex','sáb'].map(d=>`<div class="dw">${d}</div>`).join('')+'<div></div>'.repeat(pri.getDay());
+ for(let i=1;i<=tot;i++){const d=iso(new Date(a,m-1,i)),k=marc[d];const pas=d<HOJE;
+  if(publico){const x=k?.x;h+=`<button class="d${x?' x':''}${k?.pa?' pa':''}${sel===d?' sel':''}" data-dia="${d}" ${pas||x?'disabled':''} aria-label="${i} de ${MES[m-1]}${x?', indisponível':''}">${i}</button>`}
+  else h+=`<button class="d ${sel===d?'sel':k?k.c:''}" data-dia="${d}" style="${pas?'opacity:.45':''}">${i}${k&&k.q?`<sup>${k.q}</sup>`:''}${k&&k.cp?'<i class="cpd"></i>':''}</button>`}
+ return h+'</div></div>'}
+const mover=(base,d)=>{const[a,m]=base.split('-').map(Number);return iso(new Date(a,m-1+d,1)).slice(0,7)};
+
+/* ── RESERVA ── */
+const R0=()=>({etapa:0,svc:'',d:{nome:'',tel:'',email:'',evento:'',cidade:'',uf:'MG',local:'',desc:'',info:''},data:'',hora:'',err:{},msg:'',prot:'',mes:HOJE.slice(0,7)});
+let R=R0();
+function novaReserva(o){const prot='FM-'+uid().slice(0,6).toUpperCase();S.reservas.unshift({id:uid(),prot,svc:o.svc,svcT:o.svcT||(RES().find(x=>x.slug===o.svc)||ALL().find(x=>x.slug===o.svc)).t,nome:o.nome,tel:o.tel,email:o.email||'',evento:o.evento,cidade:o.cidade,uf:o.uf,local:o.local||'',desc:o.desc||'',info:o.info||'',data:o.data,hora:o.hora||'',status:'pendente',nova:true,cliente:S.sessao||null,hi:null,hf:null,criado:agora(),origem:o.origem||'site',periodo:o.periodo||null,empresa:o.empresa||'',sug:null,msgCli:'',interna:''});salvar();return prot}
+function wz(){const et=['Serviço','Seus dados','Data','Confirmação'];$('#stp').innerHTML=et.map((n,i)=>`<li class="${R.etapa>=i?'on':''}"><i></i><span>${n}</span></li>`).join('');
+ const s=RES().find(x=>x.slug===R.svc),E=R.err,mk=marcPublico();let h='';
+ if(R.etapa===0)h=`<h2 class="t h3">Escolha o <em>serviço</em></h2><p class="muted">Selecione a categoria que mais combina com o seu projeto.</p><div class="op">${RES().map(x=>`<button class="${x.slug===R.svc?'on':''}" data-pick="${x.slug}">${thumb(x)}<span><small>${x.n}</small><h4>${x.t}</h4><p>${x.d}</p></span></button>`).join('')}</div>`;
+ if(R.etapa===1){const d=R.d,f=(k,l,ph,t='text',c='')=>`<label class="fl ${c}"><span>${l}</span><input class="in" name="${k}" type="${t}" value="${esc(d[k])}" placeholder="${ph}">${E[k]?`<span class="er">${E[k]}</span>`:''}</label>`;
+  h=`<h2 class="t h3">Conte sobre o <em>projeto</em></h2><p class="muted">Campos com * são obrigatórios.</p><form id="fm" class="g2c" style="margin-top:28px" novalidate><label class="fl c2"><span>Serviço desejado *</span><select class="in" name="svc">${RES().map(x=>`<option value="${x.slug}" ${x.slug===R.svc?'selected':''}>${x.t}</option>`).join('')}</select></label>
+  ${f('nome','Nome completo *','Seu nome')}${f('tel','Telefone / WhatsApp *','(35) 9 9999-9999','tel')}${f('email','E-mail (opcional)','voce@email.com','email')}${f('evento','Nome do evento ou projeto *','Ex.: Casamento Ana & Pedro')}${f('cidade','Cidade *','Cidade')}
+  <label class="fl"><span>Estado *</span><select class="in" name="uf">${'AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO'.split(' ').map(u=>`<option ${u===d.uf?'selected':''}>${u}</option>`).join('')}</select></label>
+  ${f('local','Local do evento','Nome do espaço, endereço ou bairro','text','c2')}<label class="fl c2"><span>Descrição do trabalho</span><textarea class="in" rows="4" name="desc" placeholder="O que você imagina?">${esc(d.desc)}</textarea></label><label class="fl c2"><span>Informações adicionais</span><textarea class="in" rows="3" name="info">${esc(d.info)}</textarea></label>
+  <div class="bar c2"><button type="button" class="btn b2" data-go="0">←</button><button class="btn b3">Escolher a data →</button></div></form>`}
+ if(R.etapa===2)h=`<h2 class="t h3">Escolha a <em>data</em></h2><p class="muted">Datas riscadas já estão reservadas ou indisponíveis.</p><div class="cg"><div class="box">${cal(R.data,mk,{publico:true,base:R.mes})}<div class="lg"><span>■ Livre</span><span style="color:var(--azul2)">■ Selecionada</span><span><s style="text-decoration-color:#ef4444">15</s> Indisponível</span><span style="color:#fcd34d">• Alguns horários ocupados</span></div></div>
+  <div style="display:grid;gap:16px;align-content:start"><div class="box"><p class="lb" style="font-size:.58rem">Data escolhida</p><p class="t" style="font-size:1.5rem;margin-top:10px;${R.data?'':'opacity:.3'}">${R.data?ext(R.data):'Nenhuma data'}</p>${R.data&&mk[R.data]?.pa?`<p style="color:#fcd34d;font-size:.88rem;margin:10px 0 0">Horários já reservados: ${mk[R.data].per}. Informe outro horário.</p>`:''}</div>
+  <label class="fl"><span>Horário</span><input class="in" type="time" id="hora" value="${R.hora}"></label><div class="note">Sua solicitação <b style="color:#fff">não confirma a data automaticamente</b>. Você envia pelo WhatsApp no próximo passo, e o Luan responde sobre a disponibilidade.</div></div></div>
+  ${R.msg?`<div class="al e" style="margin-top:20px">${R.msg}</div>`:''}<div class="bar"><button class="btn b2" data-go="1">←</button><button class="btn b3" id="env" ${R.data?'':'disabled'}>Revisar e enviar →</button></div>`;
+ if(R.etapa===3){const d=R.d;const msg=['Olá, Freitas Maker! Quero solicitar uma reserva pelo site.','',`Protocolo: ${R.prot}`,`Nome: ${d.nome}`,`Serviço: ${s?.t}`,`Data: ${curta(R.data)}${R.hora?' às '+R.hora:''}`,`Cidade: ${d.cidade} - ${d.uf}`,`Evento/Projeto: ${d.evento}`,d.local?`Local: ${d.local}`:'',d.desc?`Descrição: ${d.desc}`:'',d.info?`Informações adicionais: ${d.info}`:'','','Gostaria de conversar sobre a disponibilidade e contratação.'].filter((l,i,a)=>l!==''||a[i-1]!=='').join('\n');
+  h=`<div style="text-align:center;max-width:640px;margin:0 auto"><div class="ok" style="width:80px;height:80px">✓</div><h2 class="t h3" style="margin-top:30px">Falta só <em>um toque!</em></h2><p class="muted" style="font-size:1.05rem;margin-top:22px">Toque no botão abaixo para enviar sua solicitação pelo WhatsApp. Ela chega direto para o Luan, que responde sobre a disponibilidade e os próximos passos.</p>
+  <div class="rsm"><p><span>Protocolo</span><b>${R.prot}</b></p><p><span>Serviço</span><span>${s?.t}</span></p><p><span>Data solicitada</span><span>${ext(R.data)}</span></p><p><span>Situação</span><span style="color:#fcd34d">Envie pelo WhatsApp</span></p></div>
+  <a class="btn bw" style="margin-top:34px;width:100%;max-width:380px" href="${wa(WA,msg)}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><button class="muted" style="margin-top:14px;text-decoration:underline;min-height:44px;display:block;width:100%" id="nova">Fazer outra solicitação</button></div>`}
+ $('#wz').innerHTML=h}
+$('#wz').addEventListener('click',e=>{const p=e.target.closest('[data-pick]');if(p){R.svc=p.dataset.pick;wz();setTimeout(()=>{R.etapa=1;wz();scrollTo(0,0)},220);return}
+ const g=e.target.closest('[data-go]');if(g){if(R.etapa===1)ler();R.etapa=+g.dataset.go;R.msg='';wz();return}
+ const mv=e.target.closest('[data-mv]');if(mv){R.mes=mover(R.mes,+mv.dataset.mv);wz();return}
+ const d=e.target.closest('[data-dia]');if(d){R.data=d.dataset.dia;R.msg='';const hh=$('#hora');if(hh)R.hora=hh.value;wz();return}
+ if(e.target.id==='nova'){R=R0();wz();scrollTo(0,0);return}
+ if(e.target.id==='env'){R.hora=$('#hora').value;if(marcPublico()[R.data]?.x){R.msg='Esta data acabou de ficar indisponível. Por favor, escolha outra data.';R.data='';wz();return}
+  R.prot=novaReserva({...R.d,tel:R.d.tel.replace(/\D/g,''),svc:R.svc,data:R.data,hora:R.hora});R.etapa=3;wz();scrollTo(0,0)}});
+function ler(){const f=$('#fm');if(!f)return;R.svc=f.elements.svc.value;['nome','tel','email','evento','cidade','uf','local','desc','info'].forEach(k=>R.d[k]=f.elements[k].value)}
+$('#wz').addEventListener('input',e=>{if(e.target.name==='tel')e.target.value=mask(e.target.value)});
+$('#wz').addEventListener('submit',e=>{e.preventDefault();ler();const d=R.d,E={};if(d.nome.trim().length<3)E.nome='Informe seu nome completo.';if(d.tel.replace(/\D/g,'').length<10)E.tel='Informe um WhatsApp válido com DDD.';if(!d.evento.trim())E.evento='Dê um nome ao seu evento ou projeto.';if(!d.cidade.trim())E.cidade='Informe a cidade.';
+ R.err=E;if(Object.keys(E).length){wz();return}R.etapa=2;wz();scrollTo(0,0)});
+
+/* Área do cliente e painel não fazem parte do site público. */
+const CT={};function conta(){}function painel(){}
+
+rota();
+}
+</script>
+</body>
+</html>
