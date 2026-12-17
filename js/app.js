@@ -3,7 +3,7 @@ if(window.top!==window.self){document.documentElement.style.display='none';try{w
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-const WA='5535998917980';
+const WA='553598917980';
 const wa=(n,m)=>`https://wa.me/${String(n).replace(/\D/g,'')}${m?'?text='+encodeURIComponent(m):''}`;
 const SV=[
  ['shows-e-eventos','01','Cobertura de Shows e Eventos','Shows, festivais e eventos registrados com energia e emoção, do palco aos bastidores.','img/luan-show-noite.webp'],
